@@ -1,17 +1,16 @@
 {
-  "updated": "2026-11-28T15:34:36.156Z",
+  "updated": "2026-11-28T23:42:30.094Z",
   "sources": [
     "Investing.com",
-    "MarketWatch",
     "investingLive"
   ],
   "items": [
     {
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-11-28T12:30:00.000Z"
+      "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+      "link": "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-11-28T18:47:50.000Z"
     },
     {
       "title": "U.S. Treasury yields rally, snapping eight-day rally as bond bulls pause",
@@ -19,20 +18,6 @@
       "source": "Investing.com",
       "category": "Macro data",
       "published": "2026-11-27T21:25:54.000Z"
-    },
-    {
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-11-27T20:16:00.000Z"
-    },
-    {
-      "title": "The warnings behind this week’s stock-market rally",
-      "link": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-11-27T18:40:00.000Z"
     },
     {
       "title": "At the close: S&P 500 records best week since April 2025",
