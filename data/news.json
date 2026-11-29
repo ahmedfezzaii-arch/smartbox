@@ -1,10 +1,25 @@
 {
-  "updated": "2026-11-29T07:31:26.687Z",
+  "updated": "2026-11-29T20:34:00.358Z",
   "sources": [
     "Investing.com",
+    "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Central banks",
+      "published": "2026-11-29T14:00:00.000Z"
+    },
+    {
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-11-29T12:26:00.000Z"
+    },
     {
       "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
       "link": "https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
@@ -193,13 +208,6 @@
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-11-26T09:01:59.000Z"
-    },
-    {
-      "title": "Dollar reverses course after earlier gains driven by hot U.S. data, AI rout",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-firms-on-tariff-risks-aussie-hits-11month-low-5049767",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-11-25T21:18:43.000Z"
     }
   ]
 }
