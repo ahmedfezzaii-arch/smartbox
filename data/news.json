@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:34:00.358Z",
+  "updated": "2026-11-30T08:27:43.309Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,18 +7,88 @@
   ],
   "items": [
     {
+      "title": "Switzerland Q3 GDP -0.1% vs +0.2% q/q expected",
+      "link": "https://investinglive.com/news/switzerland-q3-gdp-0-1-vs-0-2-q-q-expected/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-11-30T08:00:20.000Z"
+    },
+    {
+      "title": "Nasdaq futures are finding their feet again. Is this more than a relief rally?",
+      "link": "https://investinglive.com/stocks/nasdaq-futures-are-finding-their-feet-again-is-this-more-than-a-relief-rally/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-11-30T07:28:59.000Z"
+    },
+    {
+      "title": "Germany's inflation woes deepen as import prices jump 12.2% in October",
+      "link": "https://investinglive.com/news/germany-s-inflation-woes-deepen-as-import-prices-jump-12-2-in-october/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-11-30T07:00:26.000Z"
+    },
+    {
+      "title": "German retail sales rebound in October but fall short of expectations",
+      "link": "https://investinglive.com/news/german-retail-sales-rebound-in-october-but-fall-short-of-expectations/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-11-30T07:00:15.000Z"
+    },
+    {
+      "title": "Australian dollar set for worst month since 2013 on trade-weighted basis",
+      "link": "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-11-30T05:38:16.000Z"
+    },
+    {
+      "title": "BOJ governor Ueda says that his comments today aren't intended to signal anything on December meeting",
+      "link": "https://investinglive.com/central-banks/boj-governor-ueda-says-that-his-comments-today-aren-t-intended-to-signal-anything-on-december-meeting/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-11-30T05:26:40.000Z"
+    },
+    {
+      "title": "Dollar drifts higher, set for bumper Nov as rate hike bets persist",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-11-30T04:19:01.000Z"
+    },
+    {
+      "title": "Hong Kong's IPO boom offers traders an important lesson about market hype",
+      "link": "https://investinglive.com/stocks/hong-kong-s-ipo-boom-offers-traders-an-important-lesson-about-market-hype/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-11-30T02:45:16.000Z"
+    },
+    {
+      "title": "Nvidia stock is dancing around $150. What should investors make of it?",
+      "link": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-11-30T02:27:37.000Z"
+    },
+    {
+      "title": "Gold futures outlook: Bulls regain momentum, but can $3,731 break?",
+      "link": "https://investinglive.com/commodities/gold-futures-outlook-bulls-regain-momentum-but-can-3-731-break/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-11-30T01:57:13.000Z"
+    },
+    {
+      "title": "Bitcoin analysis at the start of the week showing early signs of a possible bottom",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-analysis-at-the-start-of-the-week-showing-early-signs-of-a-possible-bottom/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-11-30T01:40:14.000Z"
+    },
+    {
       "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
       "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Central banks",
       "published": "2026-11-29T14:00:00.000Z"
-    },
-    {
-      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
-      "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-11-29T12:26:00.000Z"
     },
     {
       "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
@@ -84,13 +154,6 @@
       "published": "2026-11-27T11:28:14.000Z"
     },
     {
-      "title": "Solana remains mostly rangebound as the negative macro backdrop limits the recovery. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/solana-remains-mostly-rangebound-as-the-negative-macro-backdrop-limits-the-recovery-what-s-next/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-11-27T10:40:02.000Z"
-    },
-    {
       "title": "Sterling today: Pound edges higher as risk rebound offsets Fed repricing",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-higher-as-risk-rebound-offsets-fed-repricing-5053272",
       "source": "Investing.com",
@@ -105,81 +168,11 @@
       "published": "2026-11-27T10:33:31.000Z"
     },
     {
-      "title": "Crude oil extends the rebound as growth concerns ease and US-Iran tensions provide support",
-      "link": "https://investinglive.com/commodities/crude-oil-extends-the-rebound-as-growth-concerns-ease-and-us-iran-tensions-provide-support/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-11-27T10:09:39.000Z"
-    },
-    {
       "title": "Goldman Sachs sees EUR/USD recovering toward 1.12 by year-end",
       "link": "https://www.investing.com/news/forex-news/goldman-sachs-sees-eurusd-recovering-toward-112-by-yearend-93CH-5053234",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-11-27T10:01:37.000Z"
-    },
-    {
-      "title": "Ethereum consolidates near yearly lows as bearish macro backdrop remains intact despite short-covering",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-consolidates-near-yearly-lows-as-bearish-macro-backdrop-remains-intact-despite-short-covering/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-11-27T09:12:46.000Z"
-    },
-    {
-      "title": "Germany unemployment rises more than expected in November as labour market struggles persist",
-      "link": "https://investinglive.com/news/germany-unemployment-rises-more-than-expected-in-november-as-labour-market-struggles-persist/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-11-27T08:55:12.000Z"
-    },
-    {
-      "title": "Gold extends gains after a key technical breakout as broad short-covering improves sentiment",
-      "link": "https://investinglive.com/commodities/gold-extends-gains-after-a-key-technical-breakout-as-broad-short-covering-improves-sentiment/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-11-27T08:24:04.000Z"
-    },
-    {
-      "title": "European stock market open: The rebound party rolls on",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-the-rebound-party-rolls-on/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-11-27T08:22:16.000Z"
-    },
-    {
-      "title": "Spanish inflation comes off the boil in November, offering some respite for the ECB",
-      "link": "https://investinglive.com/news/spanish-inflation-comes-off-the-boil-in-november-offering-some-respite-for-the-ecb/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-11-27T08:00:19.000Z"
-    },
-    {
-      "title": "France inflation undershoots estimates in November as energy and services price pressures ease",
-      "link": "https://investinglive.com/news/france-inflation-undershoots-estimates-in-november-as-energy-and-services-price-pressures-ease/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-11-27T07:45:33.000Z"
-    },
-    {
-      "title": "France Q3 GDP revised lower as economic woes deepen",
-      "link": "https://investinglive.com/news/france-q3-gdp-revised-lower-as-economic-woes-deepen/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-11-27T07:45:09.000Z"
-    },
-    {
-      "title": "US reportedly urged Venezuela, Iraq to consider quitting OPEC earlier this year",
-      "link": "https://investinglive.com/news/us-reportedly-urged-venezuela-iraq-to-consider-quitting-opec-earlier-this-year/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-11-27T07:18:53.000Z"
-    },
-    {
-      "title": "Reminder: Wall Street is back today but will dip buyers have the last laugh?",
-      "link": "https://investinglive.com/stocks/reminder-wall-street-is-back-today-but-will-dip-buyers-have-the-last-laugh/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-11-27T05:52:10.000Z"
     },
     {
       "title": "Loonie weakens amid Thanksgiving holiday lull, Canadian labor market data",
@@ -194,20 +187,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-11-26T09:53:31.000Z"
-    },
-    {
-      "title": "Sterling today: Pound steady as dollar holds range on U.S. holiday",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-holds-range-on-us-holiday-5052307",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-11-26T09:34:10.000Z"
-    },
-    {
-      "title": "Global bond rally eases as sticky PCE locks in December Fed hike",
-      "link": "https://www.investing.com/news/forex-news/global-bond-rally-eases-as-sticky-pce-locks-in-december-fed-hike-5052104",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-11-26T09:01:59.000Z"
     }
   ]
 }
