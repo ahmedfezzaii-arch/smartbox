@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:38:01.625Z",
+  "updated": "2026-12-03T07:27:52.489Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,67 +7,200 @@
   ],
   "items": [
     {
-      "title": "Gold chart of the day: The rebound starts to unravel as sellers eye $3,500 again",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-the-rebound-starts-to-unravel-as-sellers-eye-3-500-again/",
+      "title": "investingLive Asia-Pacific session wrap: Yen intervention risks mount as markets turn to US jobs data",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-yen-intervention-risks-mount-as-markets-turn-to-us-jobs-data/",
       "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-02T01:59:51.000Z"
+      "category": "Forex",
+      "published": "2026-12-03T05:28:51.000Z"
     },
     {
-      "title": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
-      "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
+      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+      "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-03T04:34:23.000Z"
+    },
+    {
+      "title": "Gold chart of the day: Buyers eye the $3,700 level as US jobs report looms",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-eye-the-3-700-level-as-us-jobs-report-looms/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-03T04:27:45.000Z"
+    },
+    {
+      "title": "Gold's December seasonality offers buyers hope, but will history repeat itself?",
+      "link": "https://investinglive.com/commodities/gold-s-december-seasonality-offers-buyers-hope-but-will-history-repeat-itself/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-03T01:53:59.000Z"
+    },
+    {
+      "title": "PBOC sets yuan fixing at 6.7052, strongest since July 2022",
+      "link": "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7052-strongest-since-july-2022/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-02T01:24:43.000Z"
+      "published": "2026-12-03T01:34:45.000Z"
     },
     {
-      "title": "Japan is ready to take decisive action on forex if needed, finance minister says",
-      "link": "https://investinglive.com/forex/japan-is-ready-to-take-decisive-action-on-forex-if-needed-finance-minister-says/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-02T01:01:59.000Z"
-    },
-    {
-      "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-02T01:00:00.000Z"
+      "published": "2026-12-03T01:06:00.000Z"
     },
     {
-      "title": "Australia Q3 GDP disappoints as growth becomes increasingly uneven",
-      "link": "https://investinglive.com/news/australia-q3-gdp-disappoints-as-growth-becomes-increasingly-uneven/",
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-03T01:05:00.000Z"
+    },
+    {
+      "title": "Asia stock market open: Stocks hold up as Wall Street's tech trade wobbles again",
+      "link": "https://investinglive.com/stocks/asia-stock-market-open-stocks-hold-up-as-wall-street-s-tech-trade-wobbles-again/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-03T00:53:50.000Z"
+    },
+    {
+      "title": "Japan services PMI hits six-month low as business confidence takes another hit",
+      "link": "https://investinglive.com/news/japan-services-pmi-hits-six-month-low-as-business-confidence-takes-another-hit/",
       "source": "investingLive",
       "category": "Macro data",
-      "published": "2026-12-02T00:30:26.000Z"
+      "published": "2026-12-03T00:40:12.000Z"
     },
     {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "USD/JPY on intervention watch as Katayama and Bessent set for talks today",
+      "link": "https://investinglive.com/news/usd-jpy-on-intervention-watch-as-katayama-and-bessent-set-for-talks-today/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-03T00:32:02.000Z"
+    },
+    {
+      "title": "How much trouble could French election risks spell for the euro in 2027?",
+      "link": "https://investinglive.com/forex/how-much-trouble-could-french-election-risks-spell-for-the-euro-in-2027/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-02T23:46:21.000Z"
+    },
+    {
+      "title": "Credit Agricole eyes $4,500 gold in 2027 but recommends waiting for a cheaper entry",
+      "link": "https://investinglive.com/commodities/credit-agricole-eyes-4-500-gold-in-2027-but-recommends-waiting-for-a-cheaper-entry/",
+      "source": "investingLive",
       "category": "Commodities",
-      "published": "2026-12-02T00:30:00.000Z"
+      "published": "2026-12-02T23:25:19.000Z"
     },
     {
-      "title": "Asia stock market open: Nikkei, Kospi surge as Wall Street recovery gathers steam",
-      "link": "https://investinglive.com/stocks/asia-stock-market-open-nikkei-kospi-surge-as-wall-street-recovery-gathers-steam/",
+      "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-02T23:03:00.000Z"
+    },
+    {
+      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-02T21:40:00.000Z"
+    },
+    {
+      "title": "US stocks close mixed as Dow rises and Nasdaq slips",
+      "link": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/",
       "source": "investingLive",
       "category": "Stocks",
-      "published": "2026-12-02T00:26:57.000Z"
+      "published": "2026-12-02T21:30:40.000Z"
     },
     {
-      "title": "Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
-      "link": "https://investinglive.com/forex/intervention-risks-gather-for-usd-jpy-as-dollar-bulls-tempt-fate-again/",
+      "title": "investingLive Americas FX news wrap 2 Dec: It’s a Wrap | Dow rises for a seventh day as Nasdaq slips",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/",
       "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-01T23:34:13.000Z"
+      "category": "Stocks",
+      "published": "2026-12-02T21:19:17.000Z"
     },
     {
-      "title": "Strong US labour data gets dollar bulls dreaming of a payrolls beat",
-      "link": "https://investinglive.com/news/strong-us-labour-data-gets-dollar-bulls-dreaming-of-a-payrolls-beat/",
-      "source": "investingLive",
+      "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
+      "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-01T23:02:14.000Z"
+      "published": "2026-12-02T20:42:06.000Z"
+    },
+    {
+      "title": "Gold shows signs of life as the seasonal tailwind picks up",
+      "link": "https://investinglive.com/commodities/gold-shows-signs-of-life-as-the-seasonal-tailwind-picks-up/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-02T19:46:26.000Z"
+    },
+    {
+      "title": "WTI crude oil settles at $86.99 as traders eye the 100- and 200-day moving averages",
+      "link": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-99-as-traders-eye-the-100-and-200-day-moving-averages/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-02T19:37:47.000Z"
+    },
+    {
+      "title": "ECB’s incoming president de Cos sees no need for a forceful response at this stage",
+      "link": "https://investinglive.com/central-banks/ecb-s-incoming-president-de-cos-sees-no-need-for-a-forceful-response-at-this-stage/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-02T17:50:28.000Z"
+    },
+    {
+      "title": "European stocks rally as the DAX and IBEX reclaim their 100-day moving averages",
+      "link": "https://investinglive.com/stocks/european-stocks-rally-as-the-dax-and-ibex-reclaim-their-100-day-moving-averages/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-02T17:13:45.000Z"
+    },
+    {
+      "title": "Bitcoins Technical Update: Bitcoin’s technical song remains the same as buyers and sellers trade inside the \"red box\"",
+      "link": "https://investinglive.com/cryptocurrency/bitcoins-technical-update-bitcoin-s-technical-song-remains-the-same-as-buyers-and-sellers-trade-inside-the-red-box/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-02T16:41:01.000Z"
+    },
+    {
+      "title": "EIA weekly crude oil inventories +3288K vs +363K expected",
+      "link": "https://investinglive.com/commodities/eia-weekly-crude-oil-inventories-3288k-vs-363k-expected/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-02T16:03:20.000Z"
+    },
+    {
+      "title": "ECB's Lane: I believe it would be wise to raise interest rates at the next meeting",
+      "link": "https://investinglive.com/central-banks/ecb-s-lane-i-believe-it-would-be-wise-to-raise-interest-rates-at-the-next-meeting/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-02T16:03:07.000Z"
+    },
+    {
+      "title": "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-edges-higher-as-oil-gains-offset-broad-us-dollar-strength-5061679",
+      "source": "Investing.com",
+      "category": "Commodities",
+      "published": "2026-12-02T13:38:10.000Z"
+    },
+    {
+      "title": "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
+      "link": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456",
+      "source": "Investing.com",
+      "category": "Macro data",
+      "published": "2026-12-02T13:26:25.000Z"
+    },
+    {
+      "title": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
+      "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-02T12:37:45.000Z"
+    },
+    {
+      "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-02T09:54:09.000Z"
     },
     {
       "title": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
@@ -77,60 +210,11 @@
       "published": "2026-12-01T22:26:34.000Z"
     },
     {
-      "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-      "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-01T21:58:00.000Z"
-    },
-    {
-      "title": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-usd-jpy-jumps-as-the-ai-rebound-continues/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-01T21:56:40.000Z"
-    },
-    {
-      "title": "US stocks rise as AI rebound lifts Nasdaq",
-      "link": "https://investinglive.com/stocks/us-stocks-rise-as-ai-rebound-lifts-nasdaq/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-01T21:18:23.000Z"
-    },
-    {
       "title": "Dollar hits nearly 21-month high, extending gains after best month since July 2025",
       "link": "https://www.investing.com/news/forex-news/asia-muted-dollar-steady-near-20mth-peak-after-strong-nov-gains-5057432",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-01T20:33:14.000Z"
-    },
-    {
-      "title": "WTI crude oil settles at $86.41, up 4.87%. Can buyers carry it to $89?",
-      "link": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-01T19:43:29.000Z"
-    },
-    {
-      "title": "US 10-year yield tops 5% as odds of a 50 bp Fed hike rise to 11.1%. European stocks close higher.",
-      "link": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-01T17:24:05.000Z"
-    },
-    {
-      "title": "USD/JPY climbs above the autumn high, breaks the double top",
-      "link": "https://investinglive.com/forex/usd-jpy-climbs-above-the-autumn-high-breaks-the-double-top/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-01T17:02:31.000Z"
-    },
-    {
-      "title": "The broader stock indices are making a bullish play, with the broken resistance now support",
-      "link": "https://investinglive.com/stocks/the-broader-stock-indices-are-making-a-bullish-play-with-the-broken-resistance-now-support/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-01T16:02:21.000Z"
     },
     {
       "title": "Treasury yields above 5% as ISM data keeps Fed hike bets alive",
@@ -145,76 +229,6 @@
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-12-01T15:17:23.000Z"
-    },
-    {
-      "title": "US ISM manufacturing PMI for November 55.4 versus 55.0 expected",
-      "link": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-01T15:01:06.000Z"
-    },
-    {
-      "title": "Gold moves higher despite rising yields. Can buyers clear $3,700?",
-      "link": "https://investinglive.com/commodities/gold-moves-higher-despite-rising-yields-can-buyers-clear-3-700/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-01T14:54:18.000Z"
-    },
-    {
-      "title": "November USA final S&P Global PMI 53.8 vs 54.5 prelim",
-      "link": "https://investinglive.com/news/november-usa-final-s-p-global-pmi-53-8-vs-54-5-prelim/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-01T14:47:09.000Z"
-    },
-    {
-      "title": "November Canada S&P Global PMI 50.1 vs 49.6 prior",
-      "link": "https://investinglive.com/news/november-canada-s-p-global-pmi-50-1-vs-49-6-prior/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-01T14:33:05.000Z"
-    },
-    {
-      "title": "AI stocks outlook for 2027 as Nvidia’s Jensen Huang faces questions on Capitol Hill",
-      "link": "https://investinglive.com/stocks/ai-stocks-outlook-for-2027-as-nvidia-s-jensen-huang-faces-questions-on-capitol-hill/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-01T14:00:19.000Z"
-    },
-    {
-      "title": "Sterling today: Pound edges up as dollar rally looks stretched",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-rally-looks-stretched-5057826",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-01T09:52:10.000Z"
-    },
-    {
-      "title": "UK manufacturers report strongest growth since May in PMI survey",
-      "link": "https://www.investing.com/news/forex-news/uk-manufacturers-report-strongest-growth-since-may-in-pmi-survey-5057810",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-01T09:36:56.000Z"
-    },
-    {
-      "title": "Dollar posts strongest month since July 2025 as hawkish Fed risks loom",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-muted-dollar-drifts-higher-as-dec-rate-hike-bets-persist-5054889",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-11-30T22:01:07.000Z"
-    },
-    {
-      "title": "U.S. yields pause near 1-week highs as markets lock in Fed hike",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-eye-second-monthly-rally-as-hawkish-ecb-bets-pressure-front-end-5055141",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-11-30T21:55:49.000Z"
-    },
-    {
-      "title": "ECB’s measured approach leaves euro under pressure from dollar strength",
-      "link": "https://www.investing.com/news/forex-news/ecbs-measured-approach-leaves-euro-under-pressure-from-dollar-strength-93CH-5056267",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-11-30T14:40:08.000Z"
     }
   ]
 }
