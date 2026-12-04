@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:57:43.018Z",
+  "updated": "2026-12-04T20:53:27.151Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,81 +7,200 @@
   ],
   "items": [
     {
-      "title": "investingLive Asia-Pacific session wrap: Dip buyers lose their grip ahead of US non-farm payrolls",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T05:14:28.000Z"
+      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T20:16:00.000Z"
     },
     {
-      "title": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+      "title": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-04T19:45:57.000Z"
+    },
+    {
+      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T19:35:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T19:30:00.000Z"
+    },
+    {
+      "title": "S&P 500 down 1.5% but more stocks are up than down",
+      "link": "https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-04T18:35:27.000Z"
+    },
+    {
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T18:35:00.000Z"
+    },
+    {
+      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Macro data",
+      "published": "2026-12-04T18:33:00.000Z"
+    },
+    {
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T18:19:00.000Z"
+    },
+    {
+      "title": "Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?",
+      "link": "https://investinglive.com/commodities/gold-and-silver-technicals-the-price-of-the-two-precious-metals-found-buyers-at-similar-technical-levels-what-next/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-04T17:50:04.000Z"
+    },
+    {
+      "title": "European stocks close mixed, but all five major indices gain for the week",
+      "link": "https://investinglive.com/stocks/european-stocks-close-mixed-but-all-five-major-indices-gain-for-the-week/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-04T16:55:16.000Z"
+    },
+    {
+      "title": "Gold erases at $100 decline and turns positive after non-farm payrolls",
+      "link": "https://investinglive.com/commodities/gold-erases-at-100-decline-and-turns-positive-after-non-farm-payrolls/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-04T16:08:28.000Z"
+    },
+    {
+      "title": "The Nasdaq Composite and Nasdaq 100 are pushing lower into support. What levels are key and why?",
+      "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-pushing-lower-into-support-what-levels-are-key-and-why/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-04T15:11:19.000Z"
+    },
+    {
+      "title": "Bitcoin continues to find support near the $50K level. What does that mean for you as a trader?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-04T14:45:41.000Z"
+    },
+    {
+      "title": "Nvidia shares tumble on a report they will delay 10-Q filing",
+      "link": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-04T14:20:55.000Z"
+    },
+    {
+      "title": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
       "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
       "source": "Investing.com",
       "category": "Central banks",
-      "published": "2026-12-04T05:10:38.000Z"
+      "published": "2026-12-04T13:59:40.000Z"
     },
     {
-      "title": "Gold chart of the day: Buyers lose some shine ahead of the US jobs report",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-lose-some-shine-ahead-of-the-us-jobs-report/",
+      "title": "U.S. Treasury yields fall after shock payrolls contraction",
+      "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
+      "source": "Investing.com",
+      "category": "Macro data",
+      "published": "2026-12-04T13:42:13.000Z"
+    },
+    {
+      "title": "US November non-farm payrolls -6K vs +90K expected",
+      "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
       "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-04T04:15:47.000Z"
+      "category": "Macro data",
+      "published": "2026-12-04T13:30:13.000Z"
     },
     {
-      "title": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-      "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
+      "title": "Morning Kickstart: It's Jobs Friday. Nvidia/stocks slide after Huang’s Senate hearing",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
       "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-04T02:58:12.000Z"
-    },
-    {
-      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-04T02:34:00.000Z"
+      "published": "2026-12-04T13:15:00.000Z"
     },
     {
-      "title": "PBOC sets yuan fixing at 6.7050 but the line in the sand remains",
-      "link": "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
+      "title": "Locked and loaded for the November edition of non-farm payrolls",
+      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
       "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-04T13:12:11.000Z"
+    },
+    {
+      "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
+      "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
+      "source": "Investing.com",
       "category": "Central banks",
-      "published": "2026-12-04T01:26:32.000Z"
+      "published": "2026-12-04T13:10:38.000Z"
     },
     {
-      "title": "Asia stock market open: Stocks push higher but US jobs report looms large",
-      "link": "https://investinglive.com/stocks/asia-stock-market-open-stocks-push-higher-but-us-jobs-report-looms-large/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T00:35:50.000Z"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-04T00:17:00.000Z"
-    },
-    {
-      "title": "Will the US dollar have much to smile about in 2027?",
-      "link": "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
-      "source": "investingLive",
+      "title": "Forex option expiries for the NY cut on Dec. 4, 2026",
+      "link": "https://www.investing.com/news/forex-news/forex-option-expiries-for-the-ny-cut-on-dec-4-2026-93CH-5067260",
+      "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-04T00:06:20.000Z"
+      "published": "2026-12-04T12:51:25.000Z"
     },
     {
-      "title": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
+      "title": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-04T12:29:10.000Z"
+    },
+    {
+      "title": "What is the distribution of forecasts for the US NFP?",
+      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-04T11:31:09.000Z"
+    },
+    {
+      "title": "Zcash emerges as safe haven in the crypto space after major quantum-resistant upgrade",
+      "link": "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
       "source": "investingLive",
       "category": "Crypto",
-      "published": "2026-12-03T22:07:00.000Z"
+      "published": "2026-12-04T11:04:38.000Z"
     },
     {
-      "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-      "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-03T21:39:00.000Z"
+      "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited",
+      "link": "https://investinglive.com/commodities/crude-oil-extends-decline-on-minor-de-escalation-signals-but-persistent-risks-could-keep-downside-limited/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-04T09:47:34.000Z"
+    },
+    {
+      "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-04T09:38:09.000Z"
+    },
+    {
+      "title": "Bitcoin selloff deepens as quantum scare adds to an already negative macro backdrop. What's next?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-04T09:11:20.000Z"
+    },
+    {
+      "title": "Gold whipsaws as technical breakout triggers rally, but negative fundamentals push it back lower",
+      "link": "https://investinglive.com/commodities/gold-whipsaws-as-technical-breakout-triggers-rally-but-negative-fundamentals-push-it-back-lower/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-04T08:03:49.000Z"
     },
     {
       "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
@@ -89,62 +208,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-03T21:38:43.000Z"
-    },
-    {
-      "title": "Nasdaq leads mixed US stock close as Nvidia slips",
-      "link": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-03T21:28:57.000Z"
-    },
-    {
-      "title": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”",
-      "link": "https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-03T20:48:07.000Z"
-    },
-    {
-      "title": "WTI crude oil settles at $84.36 as sellers eye the 200-hour moving average",
-      "link": "https://investinglive.com/commodities/wti-crude-oil-settles-at-84-36-as-sellers-eye-the-200-hour-moving-average/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-03T19:43:28.000Z"
-    },
-    {
-      "title": "Gold is back on the menu because there is no new math that can break it",
-      "link": "https://investinglive.com/commodities/gold-is-back-on-the-menu-because-there-is-no-new-math-that-can-break-it/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-03T19:31:31.000Z"
-    },
-    {
-      "title": "Bitcoin plunges 12.5% as AI threatens the foundations of crypto",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-plunges-12-5-as-ai-threatens-the-foundations-of-crypto/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-03T18:44:15.000Z"
-    },
-    {
-      "title": "European stocks close mixed as Italy lags and German yields fall",
-      "link": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-03T17:21:22.000Z"
-    },
-    {
-      "title": "WTI falls below its 100-hour moving average as the U.S. inventory build outweighs Hormuz risks",
-      "link": "https://investinglive.com/commodities/wti-falls-below-its-100-hour-moving-average-as-the-u-s-inventory-build-outweighs-hormuz-risks/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-03T16:15:40.000Z"
-    },
-    {
-      "title": "ISM US November services PMI 55.8 vs 54.5 expected",
-      "link": "https://investinglive.com/news/ism-us-november-services-pmi-55-8-vs-54-5-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-03T15:00:11.000Z"
     },
     {
       "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
@@ -173,34 +236,6 @@
       "source": "Investing.com",
       "category": "Commodities",
       "published": "2026-12-02T13:38:10.000Z"
-    },
-    {
-      "title": "U.S. yields pause above 5% after sharpest jump in nearly three weeks",
-      "link": "https://www.investing.com/news/forex-news/german-bund-yields-pause-after-sharpest-jump-in-over-two-months-5060456",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-02T13:26:25.000Z"
-    },
-    {
-      "title": "USD/JPY tops ¥160 with no intervention, Citi eyes ¥164 trigger",
-      "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-02T12:37:45.000Z"
-    },
-    {
-      "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-02T09:54:09.000Z"
-    },
-    {
-      "title": "U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-steady-ahead-of-cpi-spanish-bonds-ride-election-relief-rally-5057566",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-01T22:26:34.000Z"
     }
   ]
 }
