@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:53:27.151Z",
+  "updated": "2026-12-05T07:50:49.527Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,39 @@
   ],
   "items": [
     {
-      "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-04T20:16:00.000Z"
+      "published": "2026-12-05T02:02:00.000Z"
+    },
+    {
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T23:38:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-04T23:08:00.000Z"
+    },
+    {
+      "title": "Dollar retreats after US jobs data but gained for sixth straight week",
+      "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-04T22:08:38.000Z"
+    },
+    {
+      "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-04T20:56:35.000Z"
     },
     {
       "title": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
@@ -21,46 +49,11 @@
       "published": "2026-12-04T19:45:57.000Z"
     },
     {
-      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-04T19:35:00.000Z"
-    },
-    {
-      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-04T19:30:00.000Z"
-    },
-    {
       "title": "S&P 500 down 1.5% but more stocks are up than down",
       "link": "https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/",
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-04T18:35:27.000Z"
-    },
-    {
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-04T18:35:00.000Z"
-    },
-    {
-      "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Macro data",
-      "published": "2026-12-04T18:33:00.000Z"
-    },
-    {
-      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
-      "link": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-04T18:19:00.000Z"
     },
     {
       "title": "Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?",
@@ -103,13 +96,6 @@
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-04T14:20:55.000Z"
-    },
-    {
-      "title": "Dollar retreats from 20-month high after US jobs data dents rate hike bets",
-      "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-04T13:59:40.000Z"
     },
     {
       "title": "U.S. Treasury yields fall after shock payrolls contraction",
