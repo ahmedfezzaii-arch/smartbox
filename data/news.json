@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:38:08.569Z",
+  "updated": "2026-12-06T20:34:28.633Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,18 +7,32 @@
   ],
   "items": [
     {
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-06T17:32:00.000Z"
+    },
+    {
+      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Central banks",
+      "published": "2026-12-06T14:00:00.000Z"
+    },
+    {
+      "title": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-06T08:08:23.000Z"
+    },
+    {
       "title": "It's all coming undone in bitcoin as the cryptographic crash continues",
       "link": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
       "source": "investingLive",
       "category": "Crypto",
       "published": "2026-12-05T15:34:35.000Z"
-    },
-    {
-      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-05T13:31:00.000Z"
     },
     {
       "title": "Bitcoin down 13.8% at $41,399",
@@ -173,13 +187,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-04T09:38:09.000Z"
-    },
-    {
-      "title": "Bitcoin selloff deepens as quantum scare adds to an already negative macro backdrop. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-04T09:11:20.000Z"
     },
     {
       "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
