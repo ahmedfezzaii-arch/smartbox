@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:34:28.633Z",
+  "updated": "2026-12-07T08:18:16.603Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,32 +7,123 @@
   ],
   "items": [
     {
+      "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-07T06:37:46.000Z"
+    },
+    {
+      "title": "Crypto chart of the day: Bitcoin bounces but the damage is far from undone",
+      "link": "https://investinglive.com/cryptocurrency/crypto-chart-of-the-day-bitcoin-bounces-but-the-damage-is-far-from-undone/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-07T05:53:42.000Z"
+    },
+    {
+      "title": "The central bank bonanza returns to town this week",
+      "link": "https://investinglive.com/central-banks/the-central-bank-bonanza-returns-to-town-this-week/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T05:11:09.000Z"
+    },
+    {
+      "title": "Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready",
+      "link": "https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T04:13:29.000Z"
+    },
+    {
+      "title": "Iran hits the Gulf's oil workaround as tankers are struck at Fujairah transfer hub",
+      "link": "https://investinglive.com/commodities/iran-hits-the-gulf-s-oil-workaround-as-tankers-are-struck-at-fujairah-transfer-hub/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-07T03:37:31.000Z"
+    },
+    {
+      "title": "RBA to hold at 4.85%, RBNZ to hike to 3%: UOB previews a trans-Tasman policy split",
+      "link": "https://investinglive.com/central-banks/rba-to-hold-at-4-85-rbnz-to-hike-to-3-uob-previews-a-trans-tasman-policy-split/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T03:16:37.000Z"
+    },
+    {
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-07T02:37:00.000Z"
+    },
+    {
+      "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
+      "link": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T02:36:35.000Z"
+    },
+    {
+      "title": "Stocks: India's 10-minute closing auction starts today: what traders should watch",
+      "link": "https://investinglive.com/stock-market-update/stocks-india-s-10-minute-closing-auction-starts-today-what-traders-should-watch/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T02:05:10.000Z"
+    },
+    {
+      "title": "LG Energy Solution halts global battery production after cyberattack, shares fall 5.5%",
+      "link": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T01:47:04.000Z"
+    },
+    {
+      "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
+      "link": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T01:17:56.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7073 (vs. estimate at 6.6663)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7073-vs-estimate-at-6-6663/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T01:17:14.000Z"
+    },
+    {
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6663 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6663-reuters-estimate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T00:31:12.000Z"
+    },
+    {
+      "title": "'Bonds pop bubbles': BofA flags US real yields near 3% as a warning for the AI trade",
+      "link": "https://investinglive.com/stocks/bonds-pop-bubbles-bofa-flags-us-real-yields-near-3-as-a-warning-for-the-ai-trade/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-06T23:40:46.000Z"
+    },
+    {
+      "title": "RBNZ set to hike to 3% on Wednesday, 25 of 27 economists say, with more to come by March",
+      "link": "https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-on-wednesday-25-of-27-economists-say-with-more-to-come-by-march/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-06T23:23:47.000Z"
+    },
+    {
+      "title": "NZIER Shadow Board backs a 25bp OCR hike as weak kiwi and sticky inflation bite",
+      "link": "https://investinglive.com/central-banks/nzier-shadow-board-backs-a-25bp-ocr-hike-as-weak-kiwi-and-sticky-inflation-bite/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-06T23:13:42.000Z"
+    },
+    {
       "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
       "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
       "published": "2026-12-06T17:32:00.000Z"
-    },
-    {
-      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Central banks",
-      "published": "2026-12-06T14:00:00.000Z"
-    },
-    {
-      "title": "Bitcoin outlook: BTC crashes towards $40k. Can crypto survive the AI cryptography threat?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-06T08:08:23.000Z"
-    },
-    {
-      "title": "It's all coming undone in bitcoin as the cryptographic crash continues",
-      "link": "https://investinglive.com/cryptocurrency/it-s-all-coming-undone-in-crypto-as-the-cryptographic-crash-continues/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-05T15:34:35.000Z"
     },
     {
       "title": "Bitcoin down 13.8% at $41,399",
@@ -49,95 +140,11 @@
       "published": "2026-12-04T22:08:38.000Z"
     },
     {
-      "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T20:56:35.000Z"
-    },
-    {
-      "title": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-04T19:45:57.000Z"
-    },
-    {
-      "title": "S&P 500 down 1.5% but more stocks are up than down",
-      "link": "https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T18:35:27.000Z"
-    },
-    {
-      "title": "Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?",
-      "link": "https://investinglive.com/commodities/gold-and-silver-technicals-the-price-of-the-two-precious-metals-found-buyers-at-similar-technical-levels-what-next/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-04T17:50:04.000Z"
-    },
-    {
-      "title": "European stocks close mixed, but all five major indices gain for the week",
-      "link": "https://investinglive.com/stocks/european-stocks-close-mixed-but-all-five-major-indices-gain-for-the-week/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T16:55:16.000Z"
-    },
-    {
-      "title": "Gold erases at $100 decline and turns positive after non-farm payrolls",
-      "link": "https://investinglive.com/commodities/gold-erases-at-100-decline-and-turns-positive-after-non-farm-payrolls/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-04T16:08:28.000Z"
-    },
-    {
-      "title": "The Nasdaq Composite and Nasdaq 100 are pushing lower into support. What levels are key and why?",
-      "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-pushing-lower-into-support-what-levels-are-key-and-why/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T15:11:19.000Z"
-    },
-    {
-      "title": "Bitcoin continues to find support near the $50K level. What does that mean for you as a trader?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-04T14:45:41.000Z"
-    },
-    {
-      "title": "Nvidia shares tumble on a report they will delay 10-Q filing",
-      "link": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T14:20:55.000Z"
-    },
-    {
       "title": "U.S. Treasury yields fall after shock payrolls contraction",
       "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
       "source": "Investing.com",
       "category": "Macro data",
       "published": "2026-12-04T13:42:13.000Z"
-    },
-    {
-      "title": "US November non-farm payrolls -6K vs +90K expected",
-      "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T13:30:13.000Z"
-    },
-    {
-      "title": "Morning Kickstart: It's Jobs Friday. Nvidia/stocks slide after Huang’s Senate hearing",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-04T13:15:00.000Z"
-    },
-    {
-      "title": "Locked and loaded for the November edition of non-farm payrolls",
-      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T13:12:11.000Z"
     },
     {
       "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
@@ -152,34 +159,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-04T12:51:25.000Z"
-    },
-    {
-      "title": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
-      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T12:29:10.000Z"
-    },
-    {
-      "title": "What is the distribution of forecasts for the US NFP?",
-      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-04T11:31:09.000Z"
-    },
-    {
-      "title": "Zcash emerges as safe haven in the crypto space after major quantum-resistant upgrade",
-      "link": "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-04T11:04:38.000Z"
-    },
-    {
-      "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited",
-      "link": "https://investinglive.com/commodities/crude-oil-extends-decline-on-minor-de-escalation-signals-but-persistent-risks-could-keep-downside-limited/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-04T09:47:34.000Z"
     },
     {
       "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
@@ -208,13 +187,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-03T09:44:09.000Z"
-    },
-    {
-      "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-02T20:42:06.000Z"
     }
   ]
 }
