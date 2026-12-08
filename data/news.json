@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:18:16.603Z",
+  "updated": "2026-12-08T02:03:46.454Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,123 +7,207 @@
   ],
   "items": [
     {
-      "title": "Asian currencies mixed as dollar holds near yearly highs ahead of policy decisions",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-07T06:37:46.000Z"
-    },
-    {
-      "title": "Crypto chart of the day: Bitcoin bounces but the damage is far from undone",
-      "link": "https://investinglive.com/cryptocurrency/crypto-chart-of-the-day-bitcoin-bounces-but-the-damage-is-far-from-undone/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-07T05:53:42.000Z"
-    },
-    {
-      "title": "The central bank bonanza returns to town this week",
-      "link": "https://investinglive.com/central-banks/the-central-bank-bonanza-returns-to-town-this-week/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-07T05:11:09.000Z"
-    },
-    {
-      "title": "Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready",
-      "link": "https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-07T04:13:29.000Z"
-    },
-    {
-      "title": "Iran hits the Gulf's oil workaround as tankers are struck at Fujairah transfer hub",
-      "link": "https://investinglive.com/commodities/iran-hits-the-gulf-s-oil-workaround-as-tankers-are-struck-at-fujairah-transfer-hub/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-07T03:37:31.000Z"
-    },
-    {
-      "title": "RBA to hold at 4.85%, RBNZ to hike to 3%: UOB previews a trans-Tasman policy split",
-      "link": "https://investinglive.com/central-banks/rba-to-hold-at-4-85-rbnz-to-hike-to-3-uob-previews-a-trans-tasman-policy-split/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-07T03:16:37.000Z"
-    },
-    {
-      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-07T02:37:00.000Z"
+      "published": "2026-12-08T00:38:00.000Z"
     },
     {
-      "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-      "link": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
+      "title": "Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
+      "link": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-07T02:36:35.000Z"
+      "published": "2026-12-08T00:30:21.000Z"
     },
     {
-      "title": "Stocks: India's 10-minute closing auction starts today: what traders should watch",
-      "link": "https://investinglive.com/stock-market-update/stocks-india-s-10-minute-closing-auction-starts-today-what-traders-should-watch/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-07T02:05:10.000Z"
-    },
-    {
-      "title": "LG Energy Solution halts global battery production after cyberattack, shares fall 5.5%",
-      "link": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-07T01:47:04.000Z"
-    },
-    {
-      "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
-      "link": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-07T01:17:56.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7073 (vs. estimate at 6.6663)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7073-vs-estimate-at-6-6663/",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6635 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6-reuters-estimate/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-07T01:17:14.000Z"
+      "published": "2026-12-08T00:27:07.000Z"
     },
     {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6663 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6663-reuters-estimate/",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-08T00:27:00.000Z"
+    },
+    {
+      "title": "Nikkei and Kospi open lower as Wall Street's tech slide follows through into Asia",
+      "link": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/",
       "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-07T00:31:12.000Z"
+      "category": "Stocks",
+      "published": "2026-12-08T00:17:38.000Z"
     },
     {
-      "title": "'Bonds pop bubbles': BofA flags US real yields near 3% as a warning for the AI trade",
-      "link": "https://investinglive.com/stocks/bonds-pop-bubbles-bofa-flags-us-real-yields-near-3-as-a-warning-for-the-ai-trade/",
+      "title": "UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
+      "link": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
       "source": "investingLive",
       "category": "Macro data",
-      "published": "2026-12-06T23:40:46.000Z"
+      "published": "2026-12-08T00:07:45.000Z"
     },
     {
-      "title": "RBNZ set to hike to 3% on Wednesday, 25 of 27 economists say, with more to come by March",
-      "link": "https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-on-wednesday-25-of-27-economists-say-with-more-to-come-by-march/",
+      "title": "Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
+      "link": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-06T23:23:47.000Z"
+      "published": "2026-12-07T23:55:11.000Z"
     },
     {
-      "title": "NZIER Shadow Board backs a 25bp OCR hike as weak kiwi and sticky inflation bite",
-      "link": "https://investinglive.com/central-banks/nzier-shadow-board-backs-a-25bp-ocr-hike-as-weak-kiwi-and-sticky-inflation-bite/",
+      "title": "Standard Chartered calls the quantum scare a bitcoin problem and tips ether to gain ground",
+      "link": "https://investinglive.com/cryptocurrency/standard-chartered-calls-the-quantum-scare-a-bitcoin-problem-and-tips-ether-to-gain-ground/",
       "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-06T23:13:42.000Z"
+      "category": "Crypto",
+      "published": "2026-12-07T23:45:28.000Z"
     },
     {
-      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "title": "Is NVDA stock a buy?",
+      "link": "https://investinglive.com/stocks/is-nvda-stock-a-buy/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T23:31:24.000Z"
+    },
+    {
+      "title": "BlackRock and Fidelity back Bitcoin's quantum upgrade as BTC tries recovery from weekend rout",
+      "link": "https://investinglive.com/cryptocurrency/blackrock-and-fidelity-back-bitcoin-s-quantum-upgrade-as-btc-tries-recovery-from-weekend-rout/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-07T23:08:52.000Z"
+    },
+    {
+      "title": "Morgan Stanley's Wilson calls the stock correction over, eyes 14% earnings growth in 2027",
+      "link": "https://investinglive.com/stocks/morgan-stanley-s-wilson-calls-the-stock-correction-over-eyes-14-earnings-growth-in-2027/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T22:45:58.000Z"
+    },
+    {
+      "title": "25 months and counting: China buys gold through the slump to pass France and Italy",
+      "link": "https://investinglive.com/commodities/25-months-and-counting-china-buys-gold-through-the-slump-to-pass-france-and-italy/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-07T22:38:52.000Z"
+    },
+    {
+      "title": "Only 2 of 37 forecasters see an RBA hike today. Unpicking the two outlier calls before the RBA decision.",
+      "link": "https://investinglive.com/central-banks/only-2-of-37-forecasters-see-an-rba-hike-today-unpicking-the-two-outlier-calls-before-the-rba-decision/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T22:04:39.000Z"
+    },
+    {
+      "title": "Dollar pauses off 21-Month peak ahead of central bank gauntlet",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-yearly-highs-ahead-of-policy-decisions-5069906",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-07T21:53:54.000Z"
+    },
+    {
+      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "link": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Crypto",
+      "published": "2026-12-07T21:51:00.000Z"
+    },
+    {
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-06T17:32:00.000Z"
+      "published": "2026-12-07T21:30:00.000Z"
+    },
+    {
+      "title": "RBA set to pause at 4.85% after five hikes, but February stays live",
+      "link": "https://investinglive.com/central-banks/rba-set-to-pause-at-4-85-after-five-hikes-but-february-stays-live/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T21:24:15.000Z"
+    },
+    {
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "link": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-07T21:24:00.000Z"
+    },
+    {
+      "title": "Nasdaq slides again as U.S. stocks fall",
+      "link": "https://investinglive.com/stocks/nasdaq-slides-again-as-u-s-stocks-fall/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T21:23:31.000Z"
+    },
+    {
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Commodities",
+      "published": "2026-12-07T21:20:00.000Z"
+    },
+    {
+      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-07T21:18:00.000Z"
+    },
+    {
+      "title": "investingLive Americas market news wrap: Tesla shares sink after SpaceX merger falls apart",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T21:11:47.000Z"
+    },
+    {
+      "title": "Crude oil future settle near session lows. Earlier highs saw sellers leaning at resistance.",
+      "link": "https://investinglive.com/commodities/crude-oil-future-settle-near-session-lows-earlier-highs-saw-sellers-leaning-at-resistance/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-07T20:06:49.000Z"
+    },
+    {
+      "title": "US finds strong demand in three-year Treasury note sale",
+      "link": "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-07T18:08:22.000Z"
+    },
+    {
+      "title": "US stocks trade near session lows as Nasdaq leads the selloff on a wall of worry",
+      "link": "https://investinglive.com/stocks/us-stocks-trade-near-session-lows-as-nasdaq-leads-the-selloff/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-07T18:05:39.000Z"
+    },
+    {
+      "title": "ECB’s Brunnermeier says inflation must return to 2% in a timely manner",
+      "link": "https://investinglive.com/central-banks/ecb-s-brunnermeier-says-inflation-must-return-to-2-in-a-timely-manner/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-07T17:50:33.000Z"
+    },
+    {
+      "title": "BofA recommends selling AUD/NZD ahead of central bank meetings",
+      "link": "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-07T15:19:53.000Z"
+    },
+    {
+      "title": "U.S. yields steady after recent surge; braces for Fed and supply test",
+      "link": "https://www.investing.com/news/forex-news/german-yields-largely-steady-ahead-of-central-bank-gauntlet-5070266",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-07T13:52:44.000Z"
+    },
+    {
+      "title": "Sterling today: Pound edges up as dollar eases before Fed",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-07T10:30:01.000Z"
     },
     {
       "title": "Bitcoin down 13.8% at $41,399",
@@ -166,27 +250,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-04T09:38:09.000Z"
-    },
-    {
-      "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
-      "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-03T21:38:43.000Z"
-    },
-    {
-      "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-03T13:36:34.000Z"
-    },
-    {
-      "title": "Sterling today: Pound falls to lowest since April 2025 as dollar firms",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-03T09:44:09.000Z"
     }
   ]
 }
