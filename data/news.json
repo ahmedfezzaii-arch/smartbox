@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:28:03.491Z",
+  "updated": "2026-12-10T03:06:33.695Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,144 +7,172 @@
   ],
   "items": [
     {
-      "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+      "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
+      "link": "https://investinglive.com/stock-market-update/south-korea-readies-its-stock-market-backstop-as-the-kospi-s-post-fed-rally-fades/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-10T02:17:59.000Z"
+    },
+    {
+      "title": "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
+      "link": "https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-10T02:05:12.000Z"
+    },
+    {
+      "title": "AI-driven attacks have hit unemployment systems in at least 17 US states",
+      "link": "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-10T01:56:53.000Z"
+    },
+    {
+      "title": "SNB preview: a hold at 0% expected, but 4 things could make it a hawkish one",
+      "link": "https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-10T01:48:27.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY mid-point today at 6.7053 (vs. estimate at 6.6665)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-10T01:17:10.000Z"
+    },
+    {
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-09T11:24:00.000Z"
+      "published": "2026-12-10T01:05:00.000Z"
     },
     {
-      "title": "Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-09T10:48:23.000Z"
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-10T01:04:00.000Z"
     },
     {
-      "title": "Ethereum rejects a key resistance as further recovery hinges on the Fed. What to watch?",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-rejects-a-key-resistance-as-further-recovery-hinges-on-the-fed-what-to-watch/",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-10T01:03:00.000Z"
+    },
+    {
+      "title": "Was that the Fed's last dot plot? 3 ways a Warsh rethink could change trading in 2027",
+      "link": "https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-09T10:27:22.000Z"
+      "published": "2026-12-10T01:02:03.000Z"
     },
     {
-      "title": "Gold is consolidating ahead of the FOMC decision. What are the possible outcomes?",
-      "link": "https://investinglive.com/commodities/gold-is-consolidating-ahead-of-the-fomc-decision-what-are-the-possible-outcomes/",
+      "title": "China's CICC says the Fed may be at 'peak hawkishness': 3 reasons it sees relief in 2027",
+      "link": "https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-09T09:31:57.000Z"
+      "published": "2026-12-10T00:27:01.000Z"
     },
     {
-      "title": "Gold chart of the day: Can the Fed unlock a run towards $4,000?",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-can-the-fed-unlock-a-run-towards-4-000/",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6665 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/",
       "source": "investingLive",
       "category": "Central banks",
-      "published": "2026-12-09T09:19:59.000Z"
+      "published": "2026-12-10T00:26:29.000Z"
     },
     {
-      "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-      "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+      "title": "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
+      "link": "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-10T00:12:52.000Z"
+    },
+    {
+      "title": "Is Wall Street doing the Fed's job for it? Four views on tighter financial conditions",
+      "link": "https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T23:40:28.000Z"
+    },
+    {
+      "title": "Goldman Sachs sees a shallow Fed hiking cycle and 10-year Treasuries easing to 4.6% by end-2027",
+      "link": "https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T23:21:23.000Z"
+    },
+    {
+      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-09T22:38:00.000Z"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Central banks",
-      "published": "2026-12-09T09:19:00.000Z"
+      "published": "2026-12-09T22:27:00.000Z"
     },
     {
-      "title": "Euro yields hold near 4-month lows ahead of Fed rate call",
+      "title": "All 70 economists expect a BOJ hike this month, but dovish board picks could slow 2027",
+      "link": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T22:13:46.000Z"
+    },
+    {
+      "title": "Nvidia's stop-start 10-Q carries three warnings, yet shares finish after hours higher",
+      "link": "https://investinglive.com/stocks/nvidia-s-stop-start-10-q-carries-three-warnings-yet-shares-finish-after-hours-higher/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-09T22:04:52.000Z"
+    },
+    {
+      "title": "investingLive Americas FX news wrap 9 Dec: Fed hikes, yields fall and stocks recover late",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-9-dec-fed-hikes-yields-fall-and-stocks-recover-late/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T21:38:07.000Z"
+    },
+    {
+      "title": "After the Fed's hawkish hike, Japan's factory-gate prices lead a gentler Asian slate",
+      "link": "https://investinglive.com/news/after-the-fed-s-hawkish-hike-japan-s-factory-gate-prices-lead-a-gentler-asian-slate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T21:16:25.000Z"
+    },
+    {
+      "title": "US stocks hit the skids after presser",
+      "link": "https://investinglive.com/stocks/us-stocks-hit-the-skids-after-presser/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-09T20:30:56.000Z"
+    },
+    {
+      "title": "Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+      "link": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-09T19:37:41.000Z"
+    },
+    {
+      "title": "Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
       "link": "https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615",
       "source": "Investing.com",
       "category": "Central banks",
-      "published": "2026-12-09T09:17:21.000Z"
+      "published": "2026-12-09T19:26:22.000Z"
     },
     {
-      "title": "FOMC Preview: Forget the rate hike, this is what the market will focus on",
-      "link": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-      "source": "investingLive",
+      "title": "U.S. dollar jumps after Fed hikes key interest rate",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+      "source": "Investing.com",
       "category": "Central banks",
-      "published": "2026-12-09T08:56:03.000Z"
-    },
-    {
-      "title": "European stock market open: Regional stocks push higher but US futures flash caution",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-regional-stocks-push-higher-but-us-futures-flash-caution/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-09T08:27:06.000Z"
-    },
-    {
-      "title": "FOMC preview: Is the bar set too high for the dollar?",
-      "link": "https://investinglive.com/forex/fomc-preview-is-the-bar-set-too-high-for-the-dollar/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T07:02:30.000Z"
-    },
-    {
-      "title": "FOMC preview: What are markets pricing in ahead of the Fed decision later today?",
-      "link": "https://investinglive.com/central-banks/fomc-preview-what-are-markets-pricing-in-ahead-of-the-fed-decision-later-today/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T05:40:43.000Z"
-    },
-    {
-      "title": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T04:34:21.000Z"
-    },
-    {
-      "title": "3 reasons Goldman Sachs Asset Management still backs gold despite high real yields",
-      "link": "https://investinglive.com/commodities/3-reasons-goldman-sachs-asset-management-still-backs-gold-despite-high-real-yields/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-09T04:12:14.000Z"
-    },
-    {
-      "title": "Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-      "link": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T03:06:22.000Z"
-    },
-    {
-      "title": "RBNZ's Conway calls hike 'calibrated', not a strong cycle; Silk rules out NZ$ intervention",
-      "link": "https://investinglive.com/central-banks/rbnz-s-conway-calls-hike-calibrated-not-a-strong-cycle-silk-rules-out-nz-intervention/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T02:42:42.000Z"
-    },
-    {
-      "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-      "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-09T02:37:16.000Z"
-    },
-    {
-      "title": "RBNZ's Silk says higher rate track is a projection, not a promise, as NZD gives back gains",
-      "link": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T02:23:23.000Z"
-    },
-    {
-      "title": "Japan steps up yen warnings with USD/JPY near 161, inside the 2024 intervention zone",
-      "link": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-09T01:42:00.000Z"
-    },
-    {
-      "title": "China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)",
-      "link": "https://investinglive.com/news/china-november-cpi-0-6-y-y-expected-0-6-prior-0-7/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-09T01:31:00.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.6698)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-6698/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-09T01:17:27.000Z"
+      "published": "2026-12-09T19:13:37.000Z"
     },
     {
       "title": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
