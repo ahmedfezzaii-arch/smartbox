@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:10:52.660Z",
+  "updated": "2026-12-12T09:37:35.789Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,109 @@
   ],
   "items": [
     {
-      "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
-      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "category": "Commodities",
-      "published": "2026-12-11T14:11:00.000Z"
+      "category": "Stocks",
+      "published": "2026-12-11T22:33:00.000Z"
+    },
+    {
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-11T22:23:00.000Z"
+    },
+    {
+      "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-11T22:19:13.000Z"
+    },
+    {
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-11T22:08:00.000Z"
+    },
+    {
+      "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
+      "link": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-11T21:50:44.000Z"
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Macro data",
+      "published": "2026-12-11T21:41:00.000Z"
+    },
+    {
+      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "link": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-11T21:25:50.000Z"
+    },
+    {
+      "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact.",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-s-bear-market-is-brutal-but-one-major-technical-pattern-is-still-intact/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-11T20:49:00.000Z"
+    },
+    {
+      "title": "Fed’s Cook says at least two or three more rate hikes are in order",
+      "link": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-11T20:22:42.000Z"
+    },
+    {
+      "title": "Nasdaq leads the U.S. stock rebound as key support holds",
+      "link": "https://investinglive.com/stocks/nasdaq-leads-the-u-s-stock-rebound-as-key-support-holds/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-11T20:21:06.000Z"
+    },
+    {
+      "title": "Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'",
+      "link": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-11T19:14:15.000Z"
+    },
+    {
+      "title": "European stocks close lower across the board as the DAX leads the weekly declines",
+      "link": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-11T17:17:33.000Z"
+    },
+    {
+      "title": "Nasdaq leads stock rebound as yields fall and crude slides despite hawkish Fed talk",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-leads-stock-rebound-as-yields-fall-and-crude-slides-despite-hawkish-fed-talk/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-11T16:53:10.000Z"
+    },
+    {
+      "title": "Bitcoin buyers had their shot above $50,000 this week but failed. Sellers are back in control.",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-buyers-had-their-shot-above-50-000-this-week-but-failed-sellers-are-back-in-control/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-11T15:50:50.000Z"
+    },
+    {
+      "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-11T14:57:54.000Z"
     },
     {
       "title": "Where is the U.S. dollar headed after the latest Fed and inflation signals?",
@@ -49,13 +147,6 @@
       "published": "2026-12-11T13:20:09.000Z"
     },
     {
-      "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
-      "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-11T12:52:00.000Z"
-    },
-    {
       "title": "How have interest rate expectations changed after this week's events?",
       "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-11/",
       "source": "investingLive",
@@ -77,74 +168,11 @@
       "published": "2026-12-11T12:17:56.000Z"
     },
     {
-      "title": "Solana under pressure as growth fears mount, but improving geopolitical outlook could turn the tide",
-      "link": "https://investinglive.com/cryptocurrency/solana-under-pressure-as-growth-fears-mount-but-improving-geopolitical-outlook-could-turn-the-tide/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-11T11:24:55.000Z"
-    },
-    {
-      "title": "FX chart of the day: USD/JPY down but buyers aren't throwing in the towel just yet",
-      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-down-but-buyers-aren-t-throwing-in-the-towel-just-yet/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-11T10:59:57.000Z"
-    },
-    {
-      "title": "Dollar pauses below 21-month high yet eyes 7th weekly win",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-11T10:43:42.000Z"
-    },
-    {
       "title": "Citi sees AUD/USD falling further amid risk-off pressures",
       "link": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-11T10:39:48.000Z"
-    },
-    {
-      "title": "Crude oil tumbles as stock market rout fuels growth fears and Eisenkot victory raises de-escalation hopes",
-      "link": "https://investinglive.com/commodities/crude-oil-tumbles-as-stock-market-rout-fuels-growth-fears-and-eisenkot-victory-raises-de-escalation-hopes/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-11T10:32:17.000Z"
-    },
-    {
-      "title": "Ethereum caught between hawkish Fed and hopes of Middle East de-escalation. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-caught-between-hawkish-fed-and-hopes-of-middle-east-de-escalation-what-s-next/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-11T09:34:54.000Z"
-    },
-    {
-      "title": "Gold hit by liquidation flows as equity selloff deepens, while Eisenkot raises hopes of Iran de-escalation",
-      "link": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-11T08:58:09.000Z"
-    },
-    {
-      "title": "Nasdaq futures fell 4%. Where should prop traders look for the next trade?",
-      "link": "https://investinglive.com/stock-market-update/nasdaq-futures-fell-4-where-should-prop-traders-look-for-the-next-trade/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-11T08:25:12.000Z"
-    },
-    {
-      "title": "European stock market open: The selloff deepens as risk aversion continues to grip markets",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-11T08:21:41.000Z"
-    },
-    {
-      "title": "French inflation falls back below 3% in November",
-      "link": "https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-11T07:45:43.000Z"
     },
     {
       "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
