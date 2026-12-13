@@ -1,11 +1,46 @@
 {
-  "updated": "2026-12-13T04:30:27.239Z",
+  "updated": "2026-12-13T21:41:36.064Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Monday open indicative forex prices, 14 December 2026 - why this matters to prop traders",
+      "link": "https://investinglive.com/forex/monday-open-indicative-forex-prices-14-december-2026-why-this-matters-to-prop-traders/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-13T20:56:47.000Z"
+    },
+    {
+      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+      "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Central banks",
+      "published": "2026-12-13T15:56:00.000Z"
+    },
+    {
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-13T15:00:00.000Z"
+    },
+    {
+      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+      "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Central banks",
+      "published": "2026-12-13T14:00:00.000Z"
+    },
+    {
+      "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+      "link": "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-13T10:23:51.000Z"
+    },
     {
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
@@ -19,13 +54,6 @@
       "source": "Investing.com",
       "category": "Crypto",
       "published": "2026-12-12T18:21:53.000Z"
-    },
-    {
-      "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-12T17:27:00.000Z"
     },
     {
       "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
@@ -140,13 +168,6 @@
       "published": "2026-12-11T13:20:09.000Z"
     },
     {
-      "title": "How have interest rate expectations changed after this week's events?",
-      "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-11/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-11T12:46:43.000Z"
-    },
-    {
       "title": "investingLive European session wrap: US futures fight back as oil prices tumble",
       "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
       "source": "investingLive",
@@ -166,20 +187,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-11T10:39:48.000Z"
-    },
-    {
-      "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-10T23:08:34.000Z"
-    },
-    {
-      "title": "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
-      "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-10T13:40:17.000Z"
     }
   ]
 }
