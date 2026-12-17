@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:06:27.687Z",
+  "updated": "2026-12-17T05:55:24.437Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,172 @@
   ],
   "items": [
     {
+      "title": "Dollar steadies near 21-mth high, Asia FX flat as c.bank meetings loom",
+      "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-17T04:44:16.000Z"
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: chip shares rebound",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-17T04:31:06.000Z"
+    },
+    {
+      "title": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide?",
+      "link": "https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T03:41:32.000Z"
+    },
+    {
+      "title": "Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea",
+      "link": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-17T03:17:33.000Z"
+    },
+    {
+      "title": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one",
+      "link": "https://investinglive.com/cryptocurrency/ai-finds-a-new-route-to-bitcoin-s-private-keys-but-it-is-far-slower-than-the-old-one/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-17T02:51:48.000Z"
+    },
+    {
+      "title": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
+      "link": "https://investinglive.com/commodities/copper-rises-from-a-one-year-low-is-dr-copper-still-warning-of-a-slowdown/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-17T02:10:17.000Z"
+    },
+    {
+      "title": "Gold may have a renewed source of support: fear that AI could break encryption",
+      "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-17T01:50:05.000Z"
+    },
+    {
+      "title": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
+      "link": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T01:17:11.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T01:16:23.000Z"
+    },
+    {
+      "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
+      "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-17T01:07:32.000Z"
+    },
+    {
+      "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
+      "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-17T00:45:11.000Z"
+    },
+    {
+      "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
+      "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-17T00:31:23.000Z"
+    },
+    {
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7241 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7241-reuters-estimate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T00:15:59.000Z"
+    },
+    {
+      "title": "China has moved five times to steady its stocks. The CSI 300 is back where it started",
+      "link": "https://investinglive.com/stock-market-update/china-has-moved-five-times-to-steady-its-stocks-the-csi-300-is-back-where-it-started/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-16T23:47:40.000Z"
+    },
+    {
+      "title": "Oracle shares jump 10% after earnings, so why did analysts cut their price targets?",
+      "link": "https://investinglive.com/stocks/oracle-shares-jump-10-after-earnings-so-why-did-analysts-cut-their-price-targets/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-16T23:33:56.000Z"
+    },
+    {
+      "title": "Oil jumps, European gas falls: why the Gulf war premium has split in two",
+      "link": "https://investinglive.com/commodities/oil-jumps-european-gas-falls-why-the-gulf-war-premium-has-split-in-two/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-16T23:06:14.000Z"
+    },
+    {
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-16T22:48:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-16T22:46:00.000Z"
+    },
+    {
+      "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
+      "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-16T22:30:15.000Z"
+    },
+    {
+      "title": "NZ GDP miss: kiwi falls and a former Labour candidate blames government policy",
+      "link": "https://investinglive.com/news/nz-gdp-miss-kiwi-falls-and-a-former-labour-candidate-blames-government-policy/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-16T22:05:40.000Z"
+    },
+    {
+      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-16T21:54:00.000Z"
+    },
+    {
+      "title": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
+      "link": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-16T21:48:59.000Z"
+    },
+    {
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-16T21:41:00.000Z"
+    },
+    {
       "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
       "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-16T20:52:00.000Z"
+      "published": "2026-12-16T21:13:00.000Z"
     },
     {
       "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
@@ -28,95 +189,11 @@
       "published": "2026-12-16T19:53:48.000Z"
     },
     {
-      "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
-      "link": "https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T19:27:15.000Z"
-    },
-    {
       "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
       "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-16T19:22:17.000Z"
-    },
-    {
-      "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-break-hourly-support-is-40-000-back-in-the-cards/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-16T18:57:51.000Z"
-    },
-    {
-      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-      "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Crypto",
-      "published": "2026-12-16T18:30:00.000Z"
-    },
-    {
-      "title": "BofA highlights three things to watch for a bottom in semiconductor stocks",
-      "link": "https://investinglive.com/stocks/bofa-highlights-three-things-to-watch-for-a-bottom-in-semiconductor-stocks/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T17:59:10.000Z"
-    },
-    {
-      "title": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
-      "link": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-16T17:18:54.000Z"
-    },
-    {
-      "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA?",
-      "link": "https://investinglive.com/commodities/crude-oil-bounces-above-78-after-surprise-inventory-draw-can-buyers-clear-the-100-hour-ma/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T17:15:02.000Z"
-    },
-    {
-      "title": "Why Morgan Stanley isn't losing the faith in stock markets",
-      "link": "https://investinglive.com/stocks/morgan-stanley-isn-t-losing-the-faith/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T16:47:49.000Z"
-    },
-    {
-      "title": "Buyers in the Nasdaq Composite and Nasdaq 100 are trying to give buyers some hope.",
-      "link": "https://investinglive.com/stocks/buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T15:20:02.000Z"
-    },
-    {
-      "title": "US December S&P Global flash services PMI 51.7 vs 54.4 expected",
-      "link": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-16T14:45:07.000Z"
-    },
-    {
-      "title": "Gold breaks hourly support as the US dollar and yields rise. What next for the precious metal?",
-      "link": "https://investinglive.com/commodities/gold-breaks-hourly-support-as-the-us-dollar-and-yields-rise-what-next-for-the-precious-metal/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T14:23:02.000Z"
-    },
-    {
-      "title": "Fed's Bowman: Process of lower inflation has stalled over the past two years",
-      "link": "https://investinglive.com/central-banks/fed-s-bowman-process-of-lower-inflation-has-stalled-over-the-past-two-years/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-16T14:02:53.000Z"
-    },
-    {
-      "title": "US November advance retail sales +0.0% vs +0.0% expected",
-      "link": "https://investinglive.com/news/us-november-advance-retail-sales-vs-0-0-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-16T13:30:06.000Z"
     },
     {
       "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
@@ -126,53 +203,11 @@
       "published": "2026-12-16T13:21:31.000Z"
     },
     {
-      "title": "Morning Kickstart: Dollar and Nasdaq 100 futures rise ahead of U.S. retail sales",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-dollar-and-nasdaq-100-futures-rise-ahead-of-u-s-retail-sales/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-16T13:13:48.000Z"
-    },
-    {
-      "title": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-16T12:16:27.000Z"
-    },
-    {
-      "title": "Zcash continues to face strong macro headwinds as it readies quantum-resistant NU8 mainnet upgrade",
-      "link": "https://investinglive.com/cryptocurrency/zcash-continues-to-face-strong-macro-headwinds-as-it-readies-quantum-resistant-nu8-mainnet-upgrade/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-16T12:15:33.000Z"
-    },
-    {
-      "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
-      "link": "https://investinglive.com/commodities/crude-oil-remains-under-pressure-as-stock-market-rout-weighs-on-demand-outlook/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T11:13:34.000Z"
-    },
-    {
       "title": "Citi sees NZD/JPY falling below ¥80 in coming months",
       "link": "https://www.investing.com/news/forex-news/citi-sees-nzdjpy-falling-below-80-in-coming-months-93CH-5089423",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-16T10:35:22.000Z"
-    },
-    {
-      "title": "Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-as-tight-financial-conditions-and-weak-equity-markets-continue-to-bite/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-16T10:23:01.000Z"
-    },
-    {
-      "title": "Prop trading gold today as day traders wonder if a key support will hold",
-      "link": "https://investinglive.com/commodities/prop-trading-gold-today-as-day-traders-wonder-if-a-key-support-will-hold/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T09:21:27.000Z"
     },
     {
       "title": "Dollar halts relentless rally after mixed U.S. producer inflation report",
@@ -201,13 +236,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-15T10:44:48.000Z"
-    },
-    {
-      "title": "Citi sees further yen strength against the Australian dollar",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-further-yen-strength-against-the-australian-dollar-93CH-5086896",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-15T10:19:48.000Z"
     }
   ]
 }
