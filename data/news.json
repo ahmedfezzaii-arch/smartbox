@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:55:24.437Z",
+  "updated": "2026-12-17T13:09:53.912Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,137 @@
   ],
   "items": [
     {
-      "title": "Dollar steadies near 21-mth high, Asia FX flat as c.bank meetings loom",
+      "title": "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T12:44:20.000Z"
+    },
+    {
+      "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-17T12:11:00.000Z"
+    },
+    {
+      "title": "BOE surprises in holding bank rate unchanged at 4.00% in December decision amid 4-5 vote split",
+      "link": "https://investinglive.com/central-banks/boe-surprises-in-holding-bank-rate-unchanged-at-4-00-in-december-decision-amid-4-5-vote-split/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T12:00:28.000Z"
+    },
+    {
+      "title": "ECB preview: A rate hike is fully priced in, but will Lagarde signal another one in March?",
+      "link": "https://investinglive.com/central-banks/ecb-preview-a-rate-hike-is-fully-priced-in-but-will-lagarde-signal-another-one-in-march/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T11:51:50.000Z"
+    },
+    {
+      "title": "Solana continues to face a tough macro environment despite promising quantum-resistant upgrades",
+      "link": "https://investinglive.com/cryptocurrency/solana-continues-to-face-a-tough-macro-environment-despite-promising-quantum-resistant-upgrades/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-17T11:30:59.000Z"
+    },
+    {
+      "title": "BoE preview: surprise hold remains a risk, with markets focusing on vote split and guidance",
+      "link": "https://investinglive.com/central-banks/boe-preview-surprise-hold-remains-a-risk-with-markets-focusing-on-vote-split-and-guidance/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T10:44:06.000Z"
+    },
+    {
+      "title": "Dollar holds near 21-month high; Euro, pound at 18-month lows before rate calls",
       "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
       "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-17T04:44:16.000Z"
+      "published": "2026-12-17T10:25:37.000Z"
+    },
+    {
+      "title": "Crude oil rebounds amid supply disruption concerns as Iran intensifies attacks in the Strait of Hormuz",
+      "link": "https://investinglive.com/commodities/crude-oil-rebounds-amid-supply-disruption-concerns-as-iran-intensifies-attacks-in-the-strait-of-hormuz/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-17T10:18:31.000Z"
+    },
+    {
+      "title": "Eurozone inflation eases as wage growth picks up ahead of ECB decision",
+      "link": "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T10:00:24.000Z"
+    },
+    {
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-17T09:51:00.000Z"
+    },
+    {
+      "title": "Citi sees USD/JPY falling to ¥145 by end of 2027",
+      "link": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-17T09:42:25.000Z"
+    },
+    {
+      "title": "Bearish macro winds continue to weigh on Ethereum, while developers target 2027 quantum-resistant rollout",
+      "link": "https://investinglive.com/cryptocurrency/bearish-macro-winds-continue-to-weigh-on-ethereum-while-developers-target-2027-quantum-resistant-rollout/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-17T09:28:40.000Z"
+    },
+    {
+      "title": "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-17T09:12:10.000Z"
+    },
+    {
+      "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-rally-as-risk-sentiment-picks-up-ahead-of-the-boe-and-ecb/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T08:49:18.000Z"
+    },
+    {
+      "title": "Gold reverses the post-US PMI dip, but remains rangebound ahead of holiday lull",
+      "link": "https://investinglive.com/commodities/gold-reverses-the-post-us-pmi-dip-but-remains-rangebound-ahead-of-holiday-lull/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-17T08:26:22.000Z"
+    },
+    {
+      "title": "FX chart of the day: USD/JPY continues to play with fire ahead of the BOJ",
+      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T07:39:59.000Z"
+    },
+    {
+      "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-17T07:23:22.000Z"
+    },
+    {
+      "title": "Wall Street bounces back but how convincing was the rebound really?",
+      "link": "https://investinglive.com/stocks/wall-street-bounces-back-but-how-convincing-was-the-rebound-really/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-17T05:54:10.000Z"
+    },
+    {
+      "title": "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
+      "link": "https://investinglive.com/central-banks/the-boe-and-ecb-take-centre-stage-as-the-central-bank-bonanza-comes-back-into-focus-today/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-17T05:31:37.000Z"
     },
     {
       "title": "investingLive Asia-Pacific market news: chip shares rebound",
@@ -40,139 +166,6 @@
       "source": "investingLive",
       "category": "Crypto",
       "published": "2026-12-17T02:51:48.000Z"
-    },
-    {
-      "title": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
-      "link": "https://investinglive.com/commodities/copper-rises-from-a-one-year-low-is-dr-copper-still-warning-of-a-slowdown/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-17T02:10:17.000Z"
-    },
-    {
-      "title": "Gold may have a renewed source of support: fear that AI could break encryption",
-      "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-17T01:50:05.000Z"
-    },
-    {
-      "title": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-      "link": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-17T01:17:11.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-17T01:16:23.000Z"
-    },
-    {
-      "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
-      "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-17T01:07:32.000Z"
-    },
-    {
-      "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
-      "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-17T00:45:11.000Z"
-    },
-    {
-      "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
-      "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-17T00:31:23.000Z"
-    },
-    {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7241 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7241-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-17T00:15:59.000Z"
-    },
-    {
-      "title": "China has moved five times to steady its stocks. The CSI 300 is back where it started",
-      "link": "https://investinglive.com/stock-market-update/china-has-moved-five-times-to-steady-its-stocks-the-csi-300-is-back-where-it-started/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T23:47:40.000Z"
-    },
-    {
-      "title": "Oracle shares jump 10% after earnings, so why did analysts cut their price targets?",
-      "link": "https://investinglive.com/stocks/oracle-shares-jump-10-after-earnings-so-why-did-analysts-cut-their-price-targets/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-16T23:33:56.000Z"
-    },
-    {
-      "title": "Oil jumps, European gas falls: why the Gulf war premium has split in two",
-      "link": "https://investinglive.com/commodities/oil-jumps-european-gas-falls-why-the-gulf-war-premium-has-split-in-two/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T23:06:14.000Z"
-    },
-    {
-      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-16T22:48:00.000Z"
-    },
-    {
-      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-16T22:46:00.000Z"
-    },
-    {
-      "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
-      "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-16T22:30:15.000Z"
-    },
-    {
-      "title": "NZ GDP miss: kiwi falls and a former Labour candidate blames government policy",
-      "link": "https://investinglive.com/news/nz-gdp-miss-kiwi-falls-and-a-former-labour-candidate-blames-government-policy/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-16T22:05:40.000Z"
-    },
-    {
-      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-16T21:54:00.000Z"
-    },
-    {
-      "title": "New Zealand Q3 GDP grows just 0.3%, half the RBNZ's estimate, as Q2 is revised to zero",
-      "link": "https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-16T21:48:59.000Z"
-    },
-    {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-16T21:41:00.000Z"
-    },
-    {
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-16T21:13:00.000Z"
     },
     {
       "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
@@ -222,20 +215,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-15T18:53:41.000Z"
-    },
-    {
-      "title": "Treasury yields edge up as hot core producer prices offset softer annual inflation",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-pause-after-longest-rally-since-2015-ahead-of-ecb-5086825",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-15T13:44:50.000Z"
-    },
-    {
-      "title": "Goldman Sachs holds EUR/USD forecast at 1.08, sees no reversal ahead",
-      "link": "https://www.investing.com/news/forex-news/goldman-sachs-holds-eurusd-forecast-at-108-sees-no-reversal-ahead-93CH-5086913",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-15T10:44:48.000Z"
     }
   ]
 }
