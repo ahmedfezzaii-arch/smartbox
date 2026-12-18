@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:50:09.999Z",
+  "updated": "2026-12-18T22:01:27.228Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,18 +7,116 @@
   ],
   "items": [
     {
-      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-18T12:13:00.000Z"
+      "published": "2026-12-18T21:47:00.000Z"
     },
     {
-      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
-      "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-18T12:00:00.000Z"
+      "published": "2026-12-18T21:37:00.000Z"
+    },
+    {
+      "title": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
+      "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T21:20:31.000Z"
+    },
+    {
+      "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-18T20:47:00.000Z"
+    },
+    {
+      "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
+      "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-18T20:18:14.000Z"
+    },
+    {
+      "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
+      "link": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T19:34:20.000Z"
+    },
+    {
+      "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
+      "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T18:40:36.000Z"
+    },
+    {
+      "title": "European stocks close higher as US stocks extend their rebound into the weekend",
+      "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T16:56:17.000Z"
+    },
+    {
+      "title": "US stock indices extend gains. What has the rally done for the technical bias?",
+      "link": "https://investinglive.com/stocks/us-stock-indices-extend-gains-what-has-the-rally-done-for-the-technical-bias/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T15:55:21.000Z"
+    },
+    {
+      "title": "Gold Technicals: The technical bias is lower for gold, but ups and downs still dominate",
+      "link": "https://investinglive.com/commodities/gold-technicals-the-technical-bias-is-lower-for-gold-but-ups-and-downs-still-dominate/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-18T15:00:26.000Z"
+    },
+    {
+      "title": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-18T14:14:59.000Z"
+    },
+    {
+      "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off?",
+      "link": "https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T14:14:51.000Z"
+    },
+    {
+      "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
+      "link": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-18T13:48:27.000Z"
+    },
+    {
+      "title": "Canada October retail sales -1.0% vs -1.5% expected",
+      "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-18T13:30:11.000Z"
+    },
+    {
+      "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T13:22:03.000Z"
+    },
+    {
+      "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T12:39:39.000Z"
     },
     {
       "title": "How have interest rate expectations changed after this week's events?",
@@ -68,111 +166,6 @@
       "source": "investingLive",
       "category": "Crypto",
       "published": "2026-12-18T10:39:50.000Z"
-    },
-    {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-18T10:14:00.000Z"
-    },
-    {
-      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-18T09:07:00.000Z"
-    },
-    {
-      "title": "Gold remains stuck in a tight range as the very thing supporting prices also caps the upside",
-      "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-18T08:58:32.000Z"
-    },
-    {
-      "title": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
-      "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-18T07:02:46.000Z"
-    },
-    {
-      "title": "BOJ governor Ueda sticks to the familiar script as focus turns to upcoming wage talks",
-      "link": "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T06:58:17.000Z"
-    },
-    {
-      "title": "Here's why the BOJ might not have the luxury of patience on rate hikes next year",
-      "link": "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T06:02:19.000Z"
-    },
-    {
-      "title": "BOJ takes interest rates back to 1995 but where does that leave the yen?",
-      "link": "https://investinglive.com/central-banks/boj-takes-interest-rates-back-to-1995-but-where-does-that-leave-the-yen/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T05:30:32.000Z"
-    },
-    {
-      "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
-      "link": "https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-18T03:55:09.000Z"
-    },
-    {
-      "title": "Why is the yen still weak when Japan keeps raising interest rates?",
-      "link": "https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T03:18:52.000Z"
-    },
-    {
-      "title": "Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one? Alt headlines:",
-      "link": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T02:59:11.000Z"
-    },
-    {
-      "title": "Bank of Japan raises interest rates to 1.50%, as widely expected",
-      "link": "https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T02:53:14.000Z"
-    },
-    {
-      "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
-      "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T02:26:02.000Z"
-    },
-    {
-      "title": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
-      "link": "https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T02:04:42.000Z"
-    },
-    {
-      "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-18T01:50:44.000Z"
-    },
-    {
-      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-18T01:07:00.000Z"
     },
     {
       "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
@@ -229,13 +222,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-16T19:22:17.000Z"
-    },
-    {
-      "title": "U.S. yields bounce off 3-week lows as 10-year snaps 5-day rally",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5089301",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-16T13:21:31.000Z"
     }
   ]
 }
