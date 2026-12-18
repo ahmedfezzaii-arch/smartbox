@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:27:22.166Z",
+  "updated": "2026-12-18T12:50:09.999Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,116 @@
   ],
   "items": [
     {
-      "title": "Asia FX: Yen holds gains after BOJ hike as dollar eyes eighth weekly advance",
+      "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-18T12:13:00.000Z"
+    },
+    {
+      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
+      "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "title": "How have interest rate expectations changed after this week's events?",
+      "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-12/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T11:55:14.000Z"
+    },
+    {
+      "title": "Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-jumped-3-7-is-it-too-late-to-buy-key-levels-for-prop-traders-day-traders-today/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-18T11:43:08.000Z"
+    },
+    {
+      "title": "Yen pares gains, dollar stable after fresh BOJ rate hike",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
       "source": "Investing.com",
       "category": "Central banks",
-      "published": "2026-12-18T04:06:25.000Z"
+      "published": "2026-12-18T11:19:13.000Z"
+    },
+    {
+      "title": "Bitcoin rebounds amid a better risk sentiment, but the Fed remains a bigger problem",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-rebounds-amid-a-better-risk-sentiment-but-the-fed-remains-a-bigger-problem/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T11:06:38.000Z"
+    },
+    {
+      "title": "Crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up",
+      "link": "https://investinglive.com/commodities/crude-oil-gets-a-double-boost-as-growth-concerns-ease-and-geopolitical-tensions-flare-up-what-s-next/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-18T11:02:56.000Z"
+    },
+    {
+      "title": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+      "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T10:55:10.000Z"
+    },
+    {
+      "title": "Zcash upgrades its quantum defences, but macro headwinds persist. What's next?",
+      "link": "https://investinglive.com/cryptocurrency/zcash-upgrades-its-quantum-defences-but-macro-headwinds-persist-what-s-next/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-18T10:39:50.000Z"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-18T10:14:00.000Z"
+    },
+    {
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-18T09:07:00.000Z"
+    },
+    {
+      "title": "Gold remains stuck in a tight range as the very thing supporting prices also caps the upside",
+      "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-18T08:58:32.000Z"
+    },
+    {
+      "title": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
+      "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-18T07:02:46.000Z"
+    },
+    {
+      "title": "BOJ governor Ueda sticks to the familiar script as focus turns to upcoming wage talks",
+      "link": "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T06:58:17.000Z"
+    },
+    {
+      "title": "Here's why the BOJ might not have the luxury of patience on rate hikes next year",
+      "link": "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T06:02:19.000Z"
+    },
+    {
+      "title": "BOJ takes interest rates back to 1995 but where does that leave the yen?",
+      "link": "https://investinglive.com/central-banks/boj-takes-interest-rates-back-to-1995-but-where-does-that-leave-the-yen/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-18T05:30:32.000Z"
     },
     {
       "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
@@ -42,13 +147,6 @@
       "published": "2026-12-18T02:53:14.000Z"
     },
     {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-18T02:46:00.000Z"
-    },
-    {
       "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
       "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
       "source": "investingLive",
@@ -70,13 +168,6 @@
       "published": "2026-12-18T01:50:44.000Z"
     },
     {
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7015/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T01:16:02.000Z"
-    },
-    {
       "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
       "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -84,102 +175,11 @@
       "published": "2026-12-18T01:07:00.000Z"
     },
     {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7015 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7015-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T00:50:11.000Z"
-    },
-    {
-      "title": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved",
-      "link": "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T00:31:15.000Z"
-    },
-    {
-      "title": "Micron beat forecasts, so why did its shares fall 8%? Five clues from the call",
-      "link": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T00:10:47.000Z"
-    },
-    {
-      "title": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
-      "link": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-17T23:32:35.000Z"
-    },
-    {
-      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-17T23:11:00.000Z"
-    },
-    {
-      "title": "The yield curve is close to a recession signal. How much of its record belongs to oil?",
-      "link": "https://investinglive.com/commodities/the-yield-curve-is-close-to-a-recession-signal-how-much-of-its-record-belongs-to-oil/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-17T23:01:38.000Z"
-    },
-    {
-      "title": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours",
-      "link": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-17T22:21:48.000Z"
-    },
-    {
-      "title": "JPMorgan names 68 top growth stock picks for 2027, and Nvidia is not one of them",
-      "link": "https://investinglive.com/stocks/jpmorgan-names-68-top-growth-stock-picks-for-2027-and-nvidia-is-not-one-of-them/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-17T22:08:27.000Z"
-    },
-    {
       "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
       "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-12-17T22:00:33.000Z"
-    },
-    {
-      "title": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
-      "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-17T21:53:42.000Z"
-    },
-    {
-      "title": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-17T21:48:55.000Z"
-    },
-    {
-      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-17T21:44:00.000Z"
-    },
-    {
-      "title": "UBS sees two more Fed hikes but says 10-year Treasury yield has probably peaked",
-      "link": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-17T21:42:14.000Z"
-    },
-    {
-      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-17T21:28:00.000Z"
     },
     {
       "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
