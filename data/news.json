@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-20T12:22:10.182Z",
+  "updated": "2026-12-20T21:39:03.780Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-20T14:59:00.000Z"
+    },
+    {
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-20T13:00:00.000Z"
+    },
     {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
@@ -119,25 +133,11 @@
       "published": "2026-12-18T12:39:39.000Z"
     },
     {
-      "title": "How have interest rate expectations changed after this week's events?",
-      "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-12/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T11:55:14.000Z"
-    },
-    {
       "title": "Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today",
       "link": "https://investinglive.com/technical-analysis/nasdaq-futures-jumped-3-7-is-it-too-late-to-buy-key-levels-for-prop-traders-day-traders-today/",
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-18T11:43:08.000Z"
-    },
-    {
-      "title": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-      "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T10:55:10.000Z"
     },
     {
       "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
@@ -173,27 +173,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-17T09:42:25.000Z"
-    },
-    {
-      "title": "Dollar jumps amid elevated Fed rate hike expectations, weighs on euro and sterling",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-16T20:49:22.000Z"
-    },
-    {
-      "title": "Deutsche Bank sees near-term dollar pullback despite bullish 2027 outlook",
-      "link": "https://www.investing.com/news/forex-news/deutsche-bank-sees-nearterm-dollar-pullback-despite-bullish-2027-outlook-93CH-5090809",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-16T19:53:48.000Z"
-    },
-    {
-      "title": "Loonie slips, hovers near March 2025 lows amid surge in U.S. dollar",
-      "link": "https://www.investing.com/news/forex-news/loonie-slips-hovers-near-march-2025-lows-amid-surge-in-us-dollar-5090780",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-16T19:22:17.000Z"
     }
   ]
 }
