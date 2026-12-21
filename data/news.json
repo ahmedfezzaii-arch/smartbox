@@ -1,11 +1,116 @@
 {
-  "updated": "2026-12-20T21:39:03.780Z",
+  "updated": "2026-12-21T05:44:03.835Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-21T05:04:33.000Z"
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T04:34:43.000Z"
+    },
+    {
+      "title": "RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts",
+      "link": "https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T04:12:13.000Z"
+    },
+    {
+      "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
+      "link": "https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T03:56:57.000Z"
+    },
+    {
+      "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
+      "link": "https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T03:27:41.000Z"
+    },
+    {
+      "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
+      "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T02:58:22.000Z"
+    },
+    {
+      "title": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
+      "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T02:32:55.000Z"
+    },
+    {
+      "title": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
+      "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T02:08:01.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T01:18:01.000Z"
+    },
+    {
+      "title": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
+      "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T00:58:00.000Z"
+    },
+    {
+      "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
+      "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T00:41:59.000Z"
+    },
+    {
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7104 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T00:19:42.000Z"
+    },
+    {
+      "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
+      "link": "https://investinglive.com/stock-market-update/china-s-stock-backstop-may-get-bigger-and-more-open-a-state-linked-paper-hints/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-20T23:58:27.000Z"
+    },
+    {
+      "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
+      "link": "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-20T23:02:24.000Z"
+    },
+    {
+      "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
+      "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-20T22:11:05.000Z"
+    },
     {
       "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
       "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
@@ -21,20 +126,6 @@
       "published": "2026-12-20T13:00:00.000Z"
     },
     {
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-19T19:31:00.000Z"
-    },
-    {
-      "title": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
-      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T22:03:53.000Z"
-    },
-    {
       "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
       "source": "Investing.com",
@@ -42,102 +133,11 @@
       "published": "2026-12-18T21:56:48.000Z"
     },
     {
-      "title": "US stocks extend the rally. Nasdaq leads the way as buying broadens",
-      "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T21:20:31.000Z"
-    },
-    {
       "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
       "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-18T20:18:14.000Z"
-    },
-    {
-      "title": "BMO sees two Fed hikes in 2027 and wonders if bond buyers will get another crack at 5.36%",
-      "link": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T19:34:20.000Z"
-    },
-    {
-      "title": "US stocks extend the rally as the S&P 500 climbs another 1.3%",
-      "link": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T18:40:36.000Z"
-    },
-    {
-      "title": "European stocks close higher as US stocks extend their rebound into the weekend",
-      "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T16:56:17.000Z"
-    },
-    {
-      "title": "US stock indices extend gains. What has the rally done for the technical bias?",
-      "link": "https://investinglive.com/stocks/us-stock-indices-extend-gains-what-has-the-rally-done-for-the-technical-bias/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T15:55:21.000Z"
-    },
-    {
-      "title": "Gold Technicals: The technical bias is lower for gold, but ups and downs still dominate",
-      "link": "https://investinglive.com/commodities/gold-technicals-the-technical-bias-is-lower-for-gold-but-ups-and-downs-still-dominate/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-18T15:00:26.000Z"
-    },
-    {
-      "title": "Bitcoin technicals: Sellers remain in control, with the $40,000 and $50,000 areas defining the broader range",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-remain-in-control-with-the-40-000-and-50-000-areas-defining-the-broader-range/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-18T14:14:59.000Z"
-    },
-    {
-      "title": "All 11 stock market sectors rallied. So why are seven of them still cooling off?",
-      "link": "https://investinglive.com/stocks/all-11-stock-market-sectors-rallied-so-why-are-seven-of-them-still-cooling-off/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T14:14:51.000Z"
-    },
-    {
-      "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
-      "link": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-18T13:48:27.000Z"
-    },
-    {
-      "title": "Canada October retail sales -1.0% vs -1.5% expected",
-      "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-18T13:30:11.000Z"
-    },
-    {
-      "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T13:22:03.000Z"
-    },
-    {
-      "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
-      "link": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-18T12:39:39.000Z"
-    },
-    {
-      "title": "Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today",
-      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-jumped-3-7-is-it-too-late-to-buy-key-levels-for-prop-traders-day-traders-today/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-18T11:43:08.000Z"
     },
     {
       "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
