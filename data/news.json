@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:44:03.835Z",
+  "updated": "2026-12-21T15:28:20.848Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,116 @@
   ],
   "items": [
     {
-      "title": "Asian currencies mixed as dollar retreats; Korean won remains under pressure",
+      "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+      "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T15:05:00.000Z"
+    },
+    {
+      "title": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
       "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-21T05:04:33.000Z"
+      "published": "2026-12-21T14:10:05.000Z"
+    },
+    {
+      "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
+      "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-move-higher-and-the-usd-slips-as-christmas-week-gets/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T13:25:48.000Z"
+    },
+    {
+      "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-21T13:13:17.000Z"
+    },
+    {
+      "title": "Nasdaq futures analysis: 3 buy-the-dip levels below VWAP and why prop traders may want to skip the first",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-analysis-3-buy-the-dip-levels-below-vwap-and-why-prop-traders-may-want-to-skip-the-first/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T12:25:44.000Z"
+    },
+    {
+      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+      "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T12:24:00.000Z"
+    },
+    {
+      "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T12:24:00.000Z"
+    },
+    {
+      "title": "Can the S&P 500 clear one last hurdle just in time for Christmas?",
+      "link": "https://investinglive.com/stocks/can-the-s-p-500-clear-one-last-hurdle-just-in-time-for-christmas/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T11:49:33.000Z"
+    },
+    {
+      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+      "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T11:21:00.000Z"
+    },
+    {
+      "title": "UK retail sales slide in December as Christmas cheer fades for retailers",
+      "link": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-21T11:12:27.000Z"
+    },
+    {
+      "title": "Sterling today: Pound edges up as dollar eases into holiday week",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-21T10:42:09.000Z"
+    },
+    {
+      "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
+      "link": "https://investinglive.com/forex/bofa-warns-eur-usd-bears-not-to-get-too-greedy-heading-into-2027/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-21T09:37:57.000Z"
+    },
+    {
+      "title": "I'm bullish on S&P 500 futures, but I wouldn't take this trade. Here's why prop traders and day traders could pay attention",
+      "link": "https://investinglive.com/technical-analysis/i-m-bullish-on-s-p-500-futures-but-i-wouldn-t-take-this-trade-here-s-why-prop-traders-and-day-traders-could-pay-attention/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T09:22:03.000Z"
+    },
+    {
+      "title": "European stock market open: Stocks edge higher to kick off Christmas week",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-edge-higher-to-kick-off-christmas-week/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T08:29:05.000Z"
+    },
+    {
+      "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
+      "link": "https://investinglive.com/commodities/gold-futures-could-fall-another-37-and-santa-s-worried-why-prop-traders-should-worry-about-the-first-3/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T06:57:10.000Z"
+    },
+    {
+      "title": "Gold chart of the day: Buyers struggle to find their Christmas cheer",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-struggle-to-find-their-christmas-cheer/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T06:35:05.000Z"
     },
     {
       "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
@@ -35,13 +140,6 @@
       "published": "2026-12-21T03:56:57.000Z"
     },
     {
-      "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
-      "link": "https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-21T03:27:41.000Z"
-    },
-    {
       "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
       "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
       "source": "investingLive",
@@ -54,76 +152,6 @@
       "source": "investingLive",
       "category": "Central banks",
       "published": "2026-12-21T02:32:55.000Z"
-    },
-    {
-      "title": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
-      "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-21T02:08:01.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T01:18:01.000Z"
-    },
-    {
-      "title": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
-      "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-21T00:58:00.000Z"
-    },
-    {
-      "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
-      "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T00:41:59.000Z"
-    },
-    {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7104 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T00:19:42.000Z"
-    },
-    {
-      "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
-      "link": "https://investinglive.com/stock-market-update/china-s-stock-backstop-may-get-bigger-and-more-open-a-state-linked-paper-hints/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-20T23:58:27.000Z"
-    },
-    {
-      "title": "UBS says buy the gold dip before Fed tightening peaks in early 2027",
-      "link": "https://investinglive.com/commodities/ubs-says-buy-the-gold-dip-before-fed-tightening-peaks-in-early-2027/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-20T23:02:24.000Z"
-    },
-    {
-      "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-      "link": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-20T22:11:05.000Z"
-    },
-    {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-      "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-20T14:59:00.000Z"
-    },
-    {
-      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-      "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-20T13:00:00.000Z"
     },
     {
       "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
@@ -152,27 +180,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-17T19:49:18.000Z"
-    },
-    {
-      "title": "U.S. yields hit 1-week highs as Fed hawks, ECB hike fuel prolonged inflation fear",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-17T14:26:14.000Z"
-    },
-    {
-      "title": "Crypto thefts double to $10 billion in 2026 after record Binance heist, researchers say",
-      "link": "https://www.investing.com/news/forex-news/crypto-thefts-double-to-10-billion-in-2026-after-record-binance-heist-researchers-say-5092916",
-      "source": "Investing.com",
-      "category": "Crypto",
-      "published": "2026-12-17T14:26:04.000Z"
-    },
-    {
-      "title": "Citi sees USD/JPY falling to ¥145 by end of 2027",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-falling-to-145-by-end-of-2027-93CH-5091958",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-17T09:42:25.000Z"
     }
   ]
 }
