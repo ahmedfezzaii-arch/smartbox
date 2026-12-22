@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:28:20.848Z",
+  "updated": "2026-12-22T00:39:05.057Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,18 +7,123 @@
   ],
   "items": [
     {
-      "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-      "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-21T15:05:00.000Z"
+      "title": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+      "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T23:58:44.000Z"
     },
     {
-      "title": "U.S. dollar weakens amid increased risk appetite, upcoming inflation data",
+      "title": "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates",
+      "link": "https://investinglive.com/commodities/rbc-rejects-2027-oil-glut-story-warning-brent-could-reach-120-if-gulf-war-escalates/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T23:39:01.000Z"
+    },
+    {
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T23:25:00.000Z"
+    },
+    {
+      "title": "Barclays doubts the 2027 oil glut and sees upside risk to its $88 Brent forecast",
+      "link": "https://investinglive.com/commodities/barclays-doubts-the-2027-oil-glut-and-sees-upside-risk-to-its-88-brent-forecast/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T22:52:17.000Z"
+    },
+    {
+      "title": "Gold forecast to average $4,500 by late 2027 as ING bets on a Fed turn",
+      "link": "https://investinglive.com/commodities/gold-forecast-to-average-4-500-by-late-2027-as-ing-bets-on-a-fed-turn/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T22:33:11.000Z"
+    },
+    {
+      "title": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
+      "link": "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T22:22:01.000Z"
+    },
+    {
+      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T21:45:39.000Z"
+    },
+    {
+      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T21:32:00.000Z"
+    },
+    {
+      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-21T21:30:00.000Z"
+    },
+    {
+      "title": "RBNZ's Breman says kiwi dollar's 17-year low complicates the inflation fight",
+      "link": "https://investinglive.com/central-banks/rbnz-s-breman-says-kiwi-dollar-s-17-year-low-complicates-the-inflation-fight/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T21:29:15.000Z"
+    },
+    {
+      "title": "US stocks extend their rebound, but AI chip export restrictions weigh on semiconductor shares",
+      "link": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T21:18:07.000Z"
+    },
+    {
+      "title": "Economic and event calendar in Asia Tuesday, December 22, 2026 - we hear from the RBA",
+      "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-tuesday-december-22-2026-we-hear-from-the-rba/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-21T21:11:39.000Z"
+    },
+    {
+      "title": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
       "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-21T14:10:05.000Z"
+      "published": "2026-12-21T20:46:01.000Z"
+    },
+    {
+      "title": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage.",
+      "link": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-21T20:24:21.000Z"
+    },
+    {
+      "title": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-21T19:47:05.000Z"
+    },
+    {
+      "title": "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
+      "link": "https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-21T19:45:47.000Z"
+    },
+    {
+      "title": "European stocks extend the rally to start the holiday-shortened week",
+      "link": "https://investinglive.com/stocks/european-stocks-extend-the-rally-to-start-the-holiday-shortened-week/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-21T18:03:45.000Z"
     },
     {
       "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
@@ -42,32 +147,11 @@
       "published": "2026-12-21T12:25:44.000Z"
     },
     {
-      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-      "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-21T12:24:00.000Z"
-    },
-    {
-      "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-21T12:24:00.000Z"
-    },
-    {
       "title": "Can the S&P 500 clear one last hurdle just in time for Christmas?",
       "link": "https://investinglive.com/stocks/can-the-s-p-500-clear-one-last-hurdle-just-in-time-for-christmas/",
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-21T11:49:33.000Z"
-    },
-    {
-      "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-      "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-21T11:21:00.000Z"
     },
     {
       "title": "UK retail sales slide in December as Christmas cheer fades for retailers",
@@ -84,76 +168,6 @@
       "published": "2026-12-21T10:42:09.000Z"
     },
     {
-      "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
-      "link": "https://investinglive.com/forex/bofa-warns-eur-usd-bears-not-to-get-too-greedy-heading-into-2027/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-21T09:37:57.000Z"
-    },
-    {
-      "title": "I'm bullish on S&P 500 futures, but I wouldn't take this trade. Here's why prop traders and day traders could pay attention",
-      "link": "https://investinglive.com/technical-analysis/i-m-bullish-on-s-p-500-futures-but-i-wouldn-t-take-this-trade-here-s-why-prop-traders-and-day-traders-could-pay-attention/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-21T09:22:03.000Z"
-    },
-    {
-      "title": "European stock market open: Stocks edge higher to kick off Christmas week",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-edge-higher-to-kick-off-christmas-week/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-21T08:29:05.000Z"
-    },
-    {
-      "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
-      "link": "https://investinglive.com/commodities/gold-futures-could-fall-another-37-and-santa-s-worried-why-prop-traders-should-worry-about-the-first-3/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-21T06:57:10.000Z"
-    },
-    {
-      "title": "Gold chart of the day: Buyers struggle to find their Christmas cheer",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-struggle-to-find-their-christmas-cheer/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-21T06:35:05.000Z"
-    },
-    {
-      "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-21T04:34:43.000Z"
-    },
-    {
-      "title": "RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts",
-      "link": "https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T04:12:13.000Z"
-    },
-    {
-      "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
-      "link": "https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T03:56:57.000Z"
-    },
-    {
-      "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
-      "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T02:58:22.000Z"
-    },
-    {
-      "title": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
-      "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-21T02:32:55.000Z"
-    },
-    {
       "title": "Dollar reigns supreme in week marked by Europe, UK, and Japan rate decisions",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
       "source": "Investing.com",
@@ -166,20 +180,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-18T20:18:14.000Z"
-    },
-    {
-      "title": "Dollar rally halts amid surge in stocks; euro, pound rise after rate decisions",
-      "link": "https://www.investing.com/news/forex-news/dollar-steadies-near-21mth-high-asia-fx-flat-as-cbank-meetings-loom-5091601",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-17T22:00:33.000Z"
-    },
-    {
-      "title": "Canadian dollar set for best day in over two weeks as greenback halts rally",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-set-for-best-day-in-over-two-weeks-as-greenback-halts-rally-5093359",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-17T19:49:18.000Z"
     }
   ]
 }
