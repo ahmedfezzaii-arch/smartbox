@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:52:44.583Z",
+  "updated": "2026-12-23T22:59:28.078Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,18 +7,165 @@
   ],
   "items": [
     {
-      "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Macro data",
-      "published": "2026-12-23T13:36:00.000Z"
+      "title": "U.S. dollar firms after hotter-than-expected inflation data",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-23T22:29:26.000Z"
     },
     {
-      "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-      "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "Stocks",
-      "published": "2026-12-23T12:59:00.000Z"
+      "published": "2026-12-23T22:13:00.000Z"
+    },
+    {
+      "title": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T21:45:21.000Z"
+    },
+    {
+      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T21:44:00.000Z"
+    },
+    {
+      "title": "US stocks close higher as AI shares rebound, but the rally lacks fireworks",
+      "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-23T21:28:17.000Z"
+    },
+    {
+      "title": "Economic and event calendar in Asia Thursday, December 24, 2026: BOJ Gov Ueda speaks",
+      "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-23T21:26:04.000Z"
+    },
+    {
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T21:22:00.000Z"
+    },
+    {
+      "title": "Gold reverses higher after testing December lows. Can buyers reclaim the former floor?",
+      "link": "https://investinglive.com/commodities/gold-reverses-higher-after-testing-december-lows-can-buyers-reclaim-the-former-floor/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T20:38:07.000Z"
+    },
+    {
+      "title": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
+      "link": "https://investinglive.com/news/openai-s-90-billion-computing-bill-may-force-its-ipo-will-the-market-have-another-case-of-indigestion/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-23T20:11:44.000Z"
+    },
+    {
+      "title": "Crude oil settles down 3.62%. Sellers regain the upper hand below the 100-hour MA.",
+      "link": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T20:00:07.000Z"
+    },
+    {
+      "title": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
+      "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-23T19:02:21.000Z"
+    },
+    {
+      "title": "Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75%",
+      "link": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-23T18:44:05.000Z"
+    },
+    {
+      "title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+      "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T18:13:09.000Z"
+    },
+    {
+      "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
+      "link": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T17:54:03.000Z"
+    },
+    {
+      "title": "Nasdaq 100 moves higher. Can buyers reclaim the key 27,734 swing level?",
+      "link": "https://investinglive.com/stocks/nasdaq-100-moves-higher-can-buyers-reclaim-the-key-27-734-swing-level/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-23T17:31:40.000Z"
+    },
+    {
+      "title": "Latin American currencies mixed as inflation pressures persist",
+      "link": "https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
+      "source": "Investing.com",
+      "category": "Macro data",
+      "published": "2026-12-23T16:03:48.000Z"
+    },
+    {
+      "title": "How Citi sees the U.S. dollar trading next",
+      "link": "https://www.investing.com/news/forex-news/how-citi-sees-the-us-dollar-trading-next-5102550",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-23T15:06:18.000Z"
+    },
+    {
+      "title": "Bitcoin retraces yesterday's gains. Can buyers hold the break points?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-23T14:24:30.000Z"
+    },
+    {
+      "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video)",
+      "link": "https://investinglive.com/commodities/2-my-christmas-gold-price-analysis-for-swing-traders-why-3-631-could-be-the-turning-point-video/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T14:06:48.000Z"
+    },
+    {
+      "title": "US November core PCE price index 3.4% y/y vs 3.4% expected",
+      "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T13:32:52.000Z"
+    },
+    {
+      "title": "Canada October GDP +0.2% vs +0.2% expected",
+      "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T13:32:32.000Z"
+    },
+    {
+      "title": "US Initial jobless claims 181K vs 190K estimate",
+      "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T13:30:14.000Z"
+    },
+    {
+      "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-strengthens-as-stocks-rebound-ahead-of-a-holiday-week-data-dump/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-23T13:17:06.000Z"
     },
     {
       "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
@@ -28,151 +175,11 @@
       "published": "2026-12-23T12:37:12.000Z"
     },
     {
-      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-23T12:36:00.000Z"
-    },
-    {
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-23T12:31:00.000Z"
-    },
-    {
-      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-23T12:20:00.000Z"
-    },
-    {
-      "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
-      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-23T10:40:17.000Z"
-    },
-    {
       "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-23T10:01:16.000Z"
-    },
-    {
-      "title": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
-      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-23T08:49:38.000Z"
-    },
-    {
-      "title": "European stock market open: A little more Christmas cheer for European equities",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-23T08:33:57.000Z"
-    },
-    {
-      "title": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
-      "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-23T08:00:13.000Z"
-    },
-    {
-      "title": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
-      "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-23T07:44:44.000Z"
-    },
-    {
-      "title": "Silver chart of the day: A break below $40 could spell trouble for gold too",
-      "link": "https://investinglive.com/commodities/silver-chart-of-the-day-a-break-below-40-could-spell-trouble-for-gold-too/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-23T05:46:13.000Z"
-    },
-    {
-      "title": "US PCE inflation is the final data hurdle before markets call it a year",
-      "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-23T04:49:41.000Z"
-    },
-    {
-      "title": "S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?",
-      "link": "https://investinglive.com/technical-analysis/s-p-500-futures-analysis-today-sellers-are-losing-momentum-but-can-buyers-regain-control/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-23T04:48:40.000Z"
-    },
-    {
-      "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
-      "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-23T02:59:27.000Z"
-    },
-    {
-      "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-      "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-23T02:19:38.000Z"
-    },
-    {
-      "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
-      "link": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-23T01:54:03.000Z"
-    },
-    {
-      "title": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
-      "link": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-23T01:16:56.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.7071)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-7071/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-23T01:15:46.000Z"
-    },
-    {
-      "title": "Dollar looks more than 4% too expensive against the euro and pound, MUFG model shows",
-      "link": "https://investinglive.com/forex/dollar-looks-more-than-4-too-expensive-against-the-euro-and-pound-mufg-model-shows/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-23T01:00:30.000Z"
-    },
-    {
-      "title": "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027",
-      "link": "https://investinglive.com/commodities/gold-could-turn-months-before-the-fed-does-td-securities-path-to-5-000-in-2027/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-23T00:25:03.000Z"
-    },
-    {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7071 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7071-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-23T00:24:41.000Z"
-    },
-    {
-      "title": "BOJ minutes: board united on more rate hikes in October, but split on how fast to go",
-      "link": "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-22T23:53:14.000Z"
     },
     {
       "title": "Bitcoin rises 6% to $47,580",
@@ -208,20 +215,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-22T09:20:35.000Z"
-    },
-    {
-      "title": "Dollar pauses relentless rally after longest weekly win streak since November 2024",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-retreats-korean-won-remains-under-pressure-5097459",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-21T20:46:01.000Z"
-    },
-    {
-      "title": "Loonie kicks off the week on a positive note amid dip in the U.S. dollar",
-      "link": "https://www.investing.com/news/forex-news/loonie-kicks-off-the-week-on-a-positive-note-amid-dip-in-the-us-dollar-5098757",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-21T19:45:47.000Z"
     }
   ]
 }
