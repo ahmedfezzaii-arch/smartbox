@@ -1,11 +1,102 @@
 {
-  "updated": "2026-12-23T06:03:57.886Z",
+  "updated": "2026-12-23T13:52:44.583Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Macro data",
+      "published": "2026-12-23T13:36:00.000Z"
+    },
+    {
+      "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+      "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T12:59:00.000Z"
+    },
+    {
+      "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-23T12:37:12.000Z"
+    },
+    {
+      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T12:36:00.000Z"
+    },
+    {
+      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T12:31:00.000Z"
+    },
+    {
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-23T12:20:00.000Z"
+    },
+    {
+      "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
+      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-23T10:40:17.000Z"
+    },
+    {
+      "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-23T10:01:16.000Z"
+    },
+    {
+      "title": "Asian currencies retreat as dollar firms ahead of U.S. inflation data",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-23T08:49:38.000Z"
+    },
+    {
+      "title": "European stock market open: A little more Christmas cheer for European equities",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-23T08:33:57.000Z"
+    },
+    {
+      "title": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
+      "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-23T08:00:13.000Z"
+    },
+    {
+      "title": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
+      "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T07:44:44.000Z"
+    },
+    {
+      "title": "Silver chart of the day: A break below $40 could spell trouble for gold too",
+      "link": "https://investinglive.com/commodities/silver-chart-of-the-day-a-break-below-40-could-spell-trouble-for-gold-too/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-23T05:46:13.000Z"
+    },
     {
       "title": "US PCE inflation is the final data hurdle before markets call it a year",
       "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
@@ -19,13 +110,6 @@
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-23T04:48:40.000Z"
-    },
-    {
-      "title": "Asian FX mostly steady as dollar holds near 21-month high ahead of U.S. inflation",
-      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-23T04:33:49.000Z"
     },
     {
       "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
@@ -91,74 +175,11 @@
       "published": "2026-12-22T23:53:14.000Z"
     },
     {
-      "title": "Why is Bitcoin rising today? Inside the $4,000 rally ahead of a $12 billion options expiry",
-      "link": "https://investinglive.com/cryptocurrency/why-is-bitcoin-rising-today-inside-the-4-000-rally-ahead-of-a-12-billion-options-expiry/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-22T23:42:25.000Z"
-    },
-    {
-      "title": "Bitcoin tops $48,000 after AI quantum notes, but the threat has not been fixed",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-tops-48-000-after-ai-quantum-notes-but-the-threat-has-not-been-fixed/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-22T23:02:29.000Z"
-    },
-    {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-22T22:45:00.000Z"
-    },
-    {
-      "title": "Private survey of oil inventories shows a headline crude oil build vs. small draw expected",
-      "link": "https://investinglive.com/commodities/private-survey-of-oil-inventories-shows-a-headline-crude-oil-build-vs-small-draw-expected/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-22T22:16:47.000Z"
-    },
-    {
       "title": "Bitcoin rises 6% to $47,580",
       "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284",
       "source": "Investing.com",
       "category": "Crypto",
       "published": "2026-12-22T22:12:25.000Z"
-    },
-    {
-      "title": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-22T22:10:36.000Z"
-    },
-    {
-      "title": "ICYMI: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees",
-      "link": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-22T21:49:53.000Z"
-    },
-    {
-      "title": "US stocks fall as AI and chip stocks take another hit",
-      "link": "https://investinglive.com/stocks/us-stocks-fall-as-ai-and-chip-stocks-take-another-hit/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-22T21:36:29.000Z"
-    },
-    {
-      "title": "BOJ minutes preview: three clues on how soon Japan's next rate hike could come",
-      "link": "https://investinglive.com/central-banks/boj-minutes-preview-three-clues-on-how-soon-japan-s-next-rate-hike-could-come/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-22T21:22:21.000Z"
-    },
-    {
-      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-      "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-22T21:00:00.000Z"
     },
     {
       "title": "Dollar flat near 21-month high a day ahead of key U.S. inflation data",
@@ -201,13 +222,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-21T19:45:47.000Z"
-    },
-    {
-      "title": "Sterling today: Pound edges up as dollar eases into holiday week",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-21T10:42:09.000Z"
     }
   ]
 }
