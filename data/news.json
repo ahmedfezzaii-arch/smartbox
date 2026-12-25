@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:04:56.906Z",
+  "updated": "2026-12-25T13:51:24.162Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -180,13 +180,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-23T10:01:16.000Z"
-    },
-    {
-      "title": "Bitcoin rises 6% to $47,580",
-      "link": "https://www.investing.com/news/forex-news/bitcoin-rises-6-to-47580-5101284",
-      "source": "Investing.com",
-      "category": "Crypto",
-      "published": "2026-12-22T22:12:25.000Z"
     }
   ]
 }
