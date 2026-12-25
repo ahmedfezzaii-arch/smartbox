@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-24T22:58:00.833Z",
+  "updated": "2026-12-25T06:04:56.906Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-25T00:10:51.000Z"
+    },
+    {
+      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
+      "link": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-24T23:34:44.000Z"
+    },
     {
       "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
@@ -138,27 +152,6 @@
       "source": "investingLive",
       "category": "Commodities",
       "published": "2026-12-24T02:42:12.000Z"
-    },
-    {
-      "title": "Ether is outpacing bitcoin: 4 catalysts for 2027, but only 2 have firm dates",
-      "link": "https://investinglive.com/cryptocurrency/ether-is-outpacing-bitcoin-4-catalysts-for-2027-but-only-2-have-firm-dates/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-24T02:14:56.000Z"
-    },
-    {
-      "title": "Fidelity, not BlackRock, is the outlier in bitcoin's latest ETF outflows",
-      "link": "https://investinglive.com/cryptocurrency/fidelity-not-blackrock-is-the-outlier-in-bitcoin-s-latest-etf-outflows/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-24T01:42:19.000Z"
-    },
-    {
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7040 (vs. estimate at 6.7036)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7040-vs-estimate-at-6-7036/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-24T01:15:40.000Z"
     },
     {
       "title": "U.S. dollar firms after hotter-than-expected inflation data",
