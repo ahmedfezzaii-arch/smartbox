@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-26T05:56:35.561Z",
+  "updated": "2026-12-26T13:09:27.124Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-26T13:01:00.000Z"
+    },
+    {
+      "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+      "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-26T07:33:52.000Z"
+    },
     {
       "title": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
       "link": "https://investinglive.com/stocks/where-will-the-s-p-500-end-2027-we-put-the-wisdom-of-the-crowd-to-the-test/",
@@ -40,13 +54,6 @@
       "source": "investingLive",
       "category": "Macro data",
       "published": "2026-12-24T21:24:58.000Z"
-    },
-    {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-24T21:00:00.000Z"
     },
     {
       "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
