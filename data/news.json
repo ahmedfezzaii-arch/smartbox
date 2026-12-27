@@ -1,10 +1,32 @@
 {
-  "updated": "2026-12-27T05:49:16.075Z",
+  "updated": "2026-12-27T13:22:22.132Z",
   "sources": [
     "Investing.com",
+    "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-27T13:15:00.000Z"
+    },
+    {
+      "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
+      "link": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-27T10:31:06.000Z"
+    },
+    {
+      "title": "Bitcoin price prediction for 2027 | Six forecasts compared",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-price-prediction-for-2027-six-forecasts-compared/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-27T07:31:03.000Z"
+    },
     {
       "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
       "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
@@ -132,20 +154,6 @@
       "published": "2026-12-24T06:44:59.000Z"
     },
     {
-      "title": "BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates",
-      "link": "https://investinglive.com/central-banks/boj-gov-ueda-says-ai-is-now-a-key-factor-in-how-fast-the-boj-raises-rates/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-24T03:57:28.000Z"
-    },
-    {
-      "title": "investingLive Asia-Pacific market news: oil shrugs off Houthi claims",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-24T03:50:07.000Z"
-    },
-    {
       "title": "U.S. dollar firms after hotter-than-expected inflation data",
       "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
       "source": "Investing.com",
@@ -165,13 +173,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-23T15:06:18.000Z"
-    },
-    {
-      "title": "Sterling today: Pound slips as dollar firms before U.S. inflation data",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-firms-before-us-inflation-data-5102060",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-23T10:01:16.000Z"
     }
   ]
 }
