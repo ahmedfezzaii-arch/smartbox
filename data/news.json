@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:41:23.413Z",
+  "updated": "2026-12-28T22:30:29.514Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,102 @@
   ],
   "items": [
     {
-      "title": "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
+      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
       "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-28T22:17:21.000Z"
+    },
+    {
+      "title": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-28T21:29:19.000Z"
+    },
+    {
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "Central banks",
-      "published": "2026-12-28T02:58:11.000Z"
+      "published": "2026-12-28T20:59:00.000Z"
+    },
+    {
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-28T19:31:00.000Z"
+    },
+    {
+      "title": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-28T17:05:13.000Z"
+    },
+    {
+      "title": "Nasdaq composite tests key swing area after falling short of the 200-day MA",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-tests-key-swing-area-after-falling-short-of-the-200-day-ma/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-28T16:03:27.000Z"
+    },
+    {
+      "title": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
+      "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-28T15:37:16.000Z"
+    },
+    {
+      "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
+      "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-28T13:32:10.000Z"
+    },
+    {
+      "title": "Morning Kickstart: US dollar rises and stocks slide as US strikes Cuba",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-us-dollar-rises-and-stocks-slide-as-us-strikes-cuba/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-28T13:28:45.000Z"
+    },
+    {
+      "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading",
+      "link": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-28T11:29:26.000Z"
+    },
+    {
+      "title": "European stock market open: A cautious start to the final trading week of the year",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-a-cautious-start-to-the-final-trading-week-of-the-year/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-28T08:27:10.000Z"
+    },
+    {
+      "title": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
+      "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-28T07:34:34.000Z"
+    },
+    {
+      "title": "FX chart of the day: The euro is heading for its worst year in more than a decade",
+      "link": "https://investinglive.com/forex/fx-chart-of-the-day-the-euro-is-heading-for-its-worst-year-in-more-than-a-decade/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-28T06:37:32.000Z"
+    },
+    {
+      "title": "S&P 500 futures analysis: Sellers have the edge after the Christmas weekend, but here’s where I’d look to buy the dip",
+      "link": "https://investinglive.com/news/s-p-500-futures-analysis-sellers-have-the-edge-after-the-christmas-weekend-but-here-s-where-i-d-look-to-buy-the-dip/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-28T06:22:25.000Z"
     },
     {
       "title": "Yen briefly hits 5-month low after BOJ policy signals",
@@ -28,165 +119,11 @@
       "published": "2026-12-28T00:02:15.000Z"
     },
     {
-      "title": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-      "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-27T23:54:32.000Z"
-    },
-    {
-      "title": "BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus",
-      "link": "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-27T21:08:13.000Z"
-    },
-    {
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-27T18:29:00.000Z"
-    },
-    {
-      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-27T15:25:00.000Z"
-    },
-    {
-      "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
-      "link": "https://investinglive.com/commodities/gold-price-forecast-2027-a-32-rally-would-still-leave-gold-below-its-record/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-27T10:31:06.000Z"
-    },
-    {
-      "title": "Bitcoin price prediction for 2027 | Six forecasts compared",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-price-prediction-for-2027-six-forecasts-compared/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-27T07:31:03.000Z"
-    },
-    {
       "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
       "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-26T07:33:52.000Z"
-    },
-    {
-      "title": "Where will the S&P 500 end 2027? We put the wisdom of the crowd to the test",
-      "link": "https://investinglive.com/stocks/where-will-the-s-p-500-end-2027-we-put-the-wisdom-of-the-crowd-to-the-test/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-25T14:40:32.000Z"
-    },
-    {
-      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-25T00:10:51.000Z"
-    },
-    {
-      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
-      "link": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-24T23:34:44.000Z"
-    },
-    {
-      "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-24T22:26:04.000Z"
-    },
-    {
-      "title": "Japan is open on 25 December 2026, Tokyo CPI data is due",
-      "link": "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-24T21:24:58.000Z"
-    },
-    {
-      "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-      "link": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-24T19:56:08.000Z"
-    },
-    {
-      "title": "US stocks close higher as the Santa Claus rally gets off to a positive start",
-      "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-24T18:10:05.000Z"
-    },
-    {
-      "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
-      "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-24T17:58:00.000Z"
-    },
-    {
-      "title": "Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
-      "link": "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-24T16:20:09.000Z"
-    },
-    {
-      "title": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
-      "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-24T15:35:28.000Z"
-    },
-    {
-      "title": "NA Morning Kickstart: Stocks rise and the USD slips as traders head into Christmas",
-      "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-24T13:34:09.000Z"
-    },
-    {
-      "title": "RBI sells net $23.8B in forex market in October",
-      "link": "https://www.investing.com/news/forex-news/rbi-sells-net-238b-in-forex-market-in-october-93CH-5103862",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-24T13:32:59.000Z"
-    },
-    {
-      "title": "U.S. yields hover above 5% after hitting two-week highs on sticky inflation fears",
-      "link": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843",
-      "source": "Investing.com",
-      "category": "Macro data",
-      "published": "2026-12-24T13:14:44.000Z"
-    },
-    {
-      "title": "How high can Nasdaq go? Why 28,500 and 29,910 are on my radar",
-      "link": "https://investinglive.com/technical-analysis/how-high-can-nasdaq-go-why-28-500-and-29-910-are-on-my-radar/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-24T10:55:30.000Z"
-    },
-    {
-      "title": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
-      "link": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-24T09:58:30.000Z"
-    },
-    {
-      "title": "Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent",
-      "link": "https://investinglive.com/commodities/oil-price-forecast-for-christmas-eve-wti-sellers-push-harder-but-gain-just-one-cent/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-24T07:14:09.000Z"
     }
   ]
 }
