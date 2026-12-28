@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-27T22:19:02.419Z",
+  "updated": "2026-12-28T06:41:23.413Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Asia FX: Yen hits 5-month low as BOJ flags inflation risks from currency weakness",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-28T02:58:11.000Z"
+    },
+    {
+      "title": "Yen briefly hits 5-month low after BOJ policy signals",
+      "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-28T02:21:22.000Z"
+    },
+    {
+      "title": "BOJ opinions: weak yen bolstered case for December hike, but one view allows for rate cuts",
+      "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-28T00:02:15.000Z"
+    },
+    {
+      "title": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+      "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-27T23:54:32.000Z"
+    },
     {
       "title": "BOJ Summary of Opinions preview: 7-2 vote puts the pace of 2027 rate hikes in focus",
       "link": "https://investinglive.com/central-banks/boj-summary-of-opinions-preview-7-2-vote-puts-the-pace-of-2027-rate-hikes-in-focus/",
@@ -26,13 +54,6 @@
       "source": "MarketWatch",
       "category": "Stocks",
       "published": "2026-12-27T15:25:00.000Z"
-    },
-    {
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-27T14:00:00.000Z"
     },
     {
       "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record",
@@ -166,20 +187,6 @@
       "source": "investingLive",
       "category": "Commodities",
       "published": "2026-12-24T07:14:09.000Z"
-    },
-    {
-      "title": "Gold chart of the day: Buyers stir the pot but how much can we trust a bounce on Christmas Eve?",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-stir-the-pot-but-how-much-can-we-trust-a-bounce-on-christmas-eve/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-24T06:44:59.000Z"
-    },
-    {
-      "title": "U.S. dollar firms after hotter-than-expected inflation data",
-      "link": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-23T22:29:26.000Z"
     }
   ]
 }
