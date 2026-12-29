@@ -1,11 +1,116 @@
 {
-  "updated": "2026-12-28T22:30:29.514Z",
+  "updated": "2026-12-29T07:12:07.562Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+      "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-29T06:30:20.000Z"
+    },
+    {
+      "title": "Some Nasdaq traders may see a sleepy market and short but this analysis and opinion says Long",
+      "link": "https://investinglive.com/technical-analysis/some-nasdaq-traders-may-see-a-sleepy-market-and-short-but-this-analysis-and-opinion-says-long/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-29T05:33:53.000Z"
+    },
+    {
+      "title": "Gold chart of the day: Going nowhere at $3,600 but sellers still have the upper hand",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-going-nowhere-at-3-600-but-sellers-still-have-the-upper-hand/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-29T05:10:10.000Z"
+    },
+    {
+      "title": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-29T04:33:10.000Z"
+    },
+    {
+      "title": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-29T04:12:54.000Z"
+    },
+    {
+      "title": "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain",
+      "link": "https://investinglive.com/commodities/standard-chartered-sees-gold-averaging-4-500-in-early-2027-but-headwinds-remain/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-29T03:25:45.000Z"
+    },
+    {
+      "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more",
+      "link": "https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-29T03:14:11.000Z"
+    },
+    {
+      "title": "A mystery buyer put $4.2 million into gold tokens in three days",
+      "link": "https://investinglive.com/commodities/a-mystery-buyer-put-4-2-million-into-gold-tokens-in-three-days/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-29T02:22:04.000Z"
+    },
+    {
+      "title": "Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
+      "link": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-29T01:57:51.000Z"
+    },
+    {
+      "title": "Ethereum's 2027 security upgrade: safer signatures first, faster transactions later",
+      "link": "https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-29T01:16:52.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7002-vs-estimate-at-6-6821/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-29T01:16:06.000Z"
+    },
+    {
+      "title": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
+      "link": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-29T00:39:04.000Z"
+    },
+    {
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6821-reuters-estimate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-29T00:26:36.000Z"
+    },
+    {
+      "title": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link",
+      "link": "https://investinglive.com/stocks/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-the-weak-link/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-28T23:33:33.000Z"
+    },
+    {
+      "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
+      "link": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-28T23:13:01.000Z"
+    },
     {
       "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
@@ -49,74 +154,11 @@
       "published": "2026-12-28T16:03:27.000Z"
     },
     {
-      "title": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
-      "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-28T15:37:16.000Z"
-    },
-    {
-      "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
-      "link": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-28T13:32:10.000Z"
-    },
-    {
-      "title": "Morning Kickstart: US dollar rises and stocks slide as US strikes Cuba",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-us-dollar-rises-and-stocks-slide-as-us-strikes-cuba/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-28T13:28:45.000Z"
-    },
-    {
-      "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading",
-      "link": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-28T11:29:26.000Z"
-    },
-    {
-      "title": "European stock market open: A cautious start to the final trading week of the year",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-a-cautious-start-to-the-final-trading-week-of-the-year/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-28T08:27:10.000Z"
-    },
-    {
-      "title": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
-      "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-28T07:34:34.000Z"
-    },
-    {
-      "title": "FX chart of the day: The euro is heading for its worst year in more than a decade",
-      "link": "https://investinglive.com/forex/fx-chart-of-the-day-the-euro-is-heading-for-its-worst-year-in-more-than-a-decade/",
-      "source": "investingLive",
-      "category": "Forex",
-      "published": "2026-12-28T06:37:32.000Z"
-    },
-    {
-      "title": "S&P 500 futures analysis: Sellers have the edge after the Christmas weekend, but here’s where I’d look to buy the dip",
-      "link": "https://investinglive.com/news/s-p-500-futures-analysis-sellers-have-the-edge-after-the-christmas-weekend-but-here-s-where-i-d-look-to-buy-the-dip/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-28T06:22:25.000Z"
-    },
-    {
       "title": "Yen briefly hits 5-month low after BOJ policy signals",
       "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-12-28T02:21:22.000Z"
-    },
-    {
-      "title": "BOJ opinions: weak yen bolstered case for December hike, but one view allows for rate cuts",
-      "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-28T00:02:15.000Z"
     },
     {
       "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
