@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:12:07.562Z",
+  "updated": "2026-12-29T19:59:32.934Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
@@ -7,11 +7,95 @@
   ],
   "items": [
     {
-      "title": "Dollar holds firm after US strikes on Cuba, yen near 5-month low",
+      "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-29T19:41:00.000Z"
+    },
+    {
+      "title": "Dollar reaches 22-month high as Fed minutes loom",
       "link": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
       "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-29T19:36:38.000Z"
+    },
+    {
+      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Macro data",
+      "published": "2026-12-29T18:43:00.000Z"
+    },
+    {
+      "title": "Gold breaks below another key floor as the dollar and yields move higher",
+      "link": "https://investinglive.com/commodities/gold-breaks-below-another-key-floor-as-the-dollar-and-yields-move-higher/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-29T18:18:38.000Z"
+    },
+    {
+      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+      "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-29T17:26:00.000Z"
+    },
+    {
+      "title": "European stocks close mostly higher as US equities drift lower and yields rise",
+      "link": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-29T17:08:53.000Z"
+    },
+    {
+      "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
+      "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-29T14:18:05.000Z"
+    },
+    {
+      "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
+      "source": "Investing.com",
+      "category": "Macro data",
+      "published": "2026-12-29T14:13:59.000Z"
+    },
+    {
+      "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+      "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-29T13:32:12.000Z"
+    },
+    {
+      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
+      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-29T10:34:10.000Z"
+    },
+    {
+      "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
+      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
+      "source": "Investing.com",
       "category": "Forex",
-      "published": "2026-12-29T06:30:20.000Z"
+      "published": "2026-12-29T10:20:12.000Z"
+    },
+    {
+      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
+      "link": "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2026-12-29T08:54:11.000Z"
+    },
+    {
+      "title": "European stock market open: Mild gains as year-end trading winds down",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-mild-gains-as-year-end-trading-winds-down/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2026-12-29T08:45:59.000Z"
     },
     {
       "title": "Some Nasdaq traders may see a sleepy market and short but this analysis and opinion says Long",
@@ -33,13 +117,6 @@
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-29T04:33:10.000Z"
-    },
-    {
-      "title": "Asia FX: Yen nears intervention threshold as Cuba strikes bolster dollar demand",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-29T04:12:54.000Z"
     },
     {
       "title": "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain",
@@ -70,13 +147,6 @@
       "published": "2026-12-29T01:57:51.000Z"
     },
     {
-      "title": "Ethereum's 2027 security upgrade: safer signatures first, faster transactions later",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-29T01:16:52.000Z"
-    },
-    {
       "title": "PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)",
       "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7002-vs-estimate-at-6-6821/",
       "source": "investingLive",
@@ -84,74 +154,11 @@
       "published": "2026-12-29T01:16:06.000Z"
     },
     {
-      "title": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-      "link": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-29T00:39:04.000Z"
-    },
-    {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6821 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6821-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-29T00:26:36.000Z"
-    },
-    {
-      "title": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link",
-      "link": "https://investinglive.com/stocks/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-the-weak-link/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-28T23:33:33.000Z"
-    },
-    {
-      "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
-      "link": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-28T23:13:01.000Z"
-    },
-    {
       "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-28T22:17:21.000Z"
-    },
-    {
-      "title": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-28T21:29:19.000Z"
-    },
-    {
-      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Central banks",
-      "published": "2026-12-28T20:59:00.000Z"
-    },
-    {
-      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-28T19:31:00.000Z"
-    },
-    {
-      "title": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-28T17:05:13.000Z"
-    },
-    {
-      "title": "Nasdaq composite tests key swing area after falling short of the 200-day MA",
-      "link": "https://investinglive.com/technical-analysis/nasdaq-tests-key-swing-area-after-falling-short-of-the-200-day-ma/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-28T16:03:27.000Z"
     },
     {
       "title": "Yen briefly hits 5-month low after BOJ policy signals",
