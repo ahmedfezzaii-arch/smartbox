@@ -1,11 +1,95 @@
 {
-  "updated": "2026-12-30T23:43:50.432Z",
+  "updated": "2026-12-31T06:26:30.596Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+      "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+      "source": "Investing.com",
+      "category": "Commodities",
+      "published": "2026-12-31T06:12:26.000Z"
+    },
+    {
+      "title": "Reaction to US imposing import tariffs on refined copper",
+      "link": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465",
+      "source": "Investing.com",
+      "category": "Commodities",
+      "published": "2026-12-31T06:06:41.000Z"
+    },
+    {
+      "title": "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-31T05:05:42.000Z"
+    },
+    {
+      "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-31T05:01:00.000Z"
+    },
+    {
+      "title": "investingLive Asia-Pacific market: US to put 15% tariff on refined copper from January 1",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-us-to-put-15-tariff-on-refined-copper-from-january-1/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-31T02:53:48.000Z"
+    },
+    {
+      "title": "Oil rises more than 2% as Riyadh alert puts Saudi supply risk back in focus",
+      "link": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-31T02:13:51.000Z"
+    },
+    {
+      "title": "China PMI: Manufacturing 49.5 (expected 49.5) Services 50.0 (prior 49.7)",
+      "link": "https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-31T01:32:21.000Z"
+    },
+    {
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.6988 (vs. estimate at 6.6659)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-31T01:17:27.000Z"
+    },
+    {
+      "title": "Bitcoin tests $50,000 as developers drop a divisive rule from their quantum plan",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
+      "source": "investingLive",
+      "category": "Crypto",
+      "published": "2026-12-31T00:54:31.000Z"
+    },
+    {
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-31T00:08:41.000Z"
+    },
+    {
+      "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
+      "link": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-31T00:01:23.000Z"
+    },
+    {
+      "title": "Index funds may soon buy $7 billion of gold and silver. Why prices might not follow",
+      "link": "https://investinglive.com/commodities/index-funds-may-buy-7-billion-of-gold-and-silver-why-prices-might-not-follow/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2026-12-30T23:17:09.000Z"
+    },
     {
       "title": "12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
       "link": "https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/",
@@ -63,32 +147,11 @@
       "published": "2026-12-30T20:21:00.000Z"
     },
     {
-      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Central banks",
-      "published": "2026-12-30T19:42:00.000Z"
-    },
-    {
-      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Macro data",
-      "published": "2026-12-30T19:41:00.000Z"
-    },
-    {
       "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
       "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
       "source": "investingLive",
       "category": "Stocks",
       "published": "2026-12-30T19:39:29.000Z"
-    },
-    {
-      "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
-      "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Forex",
-      "published": "2026-12-30T19:28:00.000Z"
     },
     {
       "title": "Dollar holds near 22-month high as Fed minutes show more rate hikes likely",
@@ -133,39 +196,11 @@
       "published": "2026-12-30T14:20:39.000Z"
     },
     {
-      "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
-      "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-30T13:22:31.000Z"
-    },
-    {
       "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-12-30T10:32:09.000Z"
-    },
-    {
-      "title": "European stock market open: A quiet start as year-end trading winds down",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-a-quiet-start-as-year-end-trading-winds-down/",
-      "source": "investingLive",
-      "category": "Stocks",
-      "published": "2026-12-30T08:31:39.000Z"
-    },
-    {
-      "title": "Spain inflation eases more than expected in December but core pressures persist",
-      "link": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
-      "source": "investingLive",
-      "category": "Macro data",
-      "published": "2026-12-30T08:00:52.000Z"
-    },
-    {
-      "title": "Gold's December seasonality looks set to fall flat, will January suffer the same fate?",
-      "link": "https://investinglive.com/commodities/gold-s-december-seasonality-looks-set-to-fall-flat-will-january-suffer-the-same-fate/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-30T06:15:43.000Z"
     },
     {
       "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
@@ -187,27 +222,6 @@
       "source": "Investing.com",
       "category": "Macro data",
       "published": "2026-12-29T14:13:59.000Z"
-    },
-    {
-      "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-29T10:34:10.000Z"
-    },
-    {
-      "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-      "source": "Investing.com",
-      "category": "Forex",
-      "published": "2026-12-28T22:17:21.000Z"
-    },
-    {
-      "title": "Yen briefly hits 5-month low after BOJ policy signals",
-      "link": "https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-28T02:21:22.000Z"
     }
   ]
 }
