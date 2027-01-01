@@ -1,11 +1,39 @@
 {
-  "updated": "2027-01-01T06:58:17.944Z",
+  "updated": "2027-01-01T19:54:34.611Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2027-01-01T18:04:00.000Z"
+    },
+    {
+      "title": "The US dollar was the runaway winner in the FX market in 2026",
+      "link": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+      "source": "investingLive",
+      "category": "Forex",
+      "published": "2027-01-01T14:10:24.000Z"
+    },
+    {
+      "title": "Silver is gaining ground on gold. Is it time to consider a pair trade?",
+      "link": "https://investinglive.com/commodities/silver-is-gaining-ground-on-gold-is-it-time-to-consider-a-pair-trade/",
+      "source": "investingLive",
+      "category": "Commodities",
+      "published": "2027-01-01T13:47:18.000Z"
+    },
+    {
+      "title": "S&P 500 futures are up just under 6% for the year and enter 2027 after a 2.35% decline. Will support hold?",
+      "link": "https://investinglive.com/stocks/s-p-500-futures-are-up-just-under-6-for-the-year-and-enter-2027-after-a-2-35-decline-will-support-hold/",
+      "source": "investingLive",
+      "category": "Stocks",
+      "published": "2027-01-01T08:52:14.000Z"
+    },
     {
       "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
       "link": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
@@ -28,13 +56,6 @@
       "published": "2026-12-31T20:58:05.000Z"
     },
     {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-31T20:35:00.000Z"
-    },
-    {
       "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
       "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
       "source": "investingLive",
@@ -47,20 +68,6 @@
       "source": "Investing.com",
       "category": "Commodities",
       "published": "2026-12-31T18:54:20.000Z"
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-31T18:43:00.000Z"
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Stocks",
-      "published": "2026-12-31T18:16:00.000Z"
     },
     {
       "title": "What Trump's copper tariffs mean for the market, and why he's doing it",
@@ -180,27 +187,6 @@
       "source": "investingLive",
       "category": "Central banks",
       "published": "2026-12-31T01:17:27.000Z"
-    },
-    {
-      "title": "Bitcoin tests $50,000 as developers drop a divisive rule from their quantum plan",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
-      "source": "investingLive",
-      "category": "Crypto",
-      "published": "2026-12-31T00:54:31.000Z"
-    },
-    {
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6659 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6659-reuters-estimate/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-31T00:08:41.000Z"
-    },
-    {
-      "title": "US companies plan 4% price rises in 2027. Why the Fed fears it’s becoming a habit",
-      "link": "https://investinglive.com/central-banks/us-companies-plan-4-price-rises-in-2027-why-the-fed-fears-it-s-becoming-a-habit/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-31T00:01:23.000Z"
     },
     {
       "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
