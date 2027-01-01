@@ -1,11 +1,46 @@
 {
-  "updated": "2026-12-31T19:52:52.007Z",
+  "updated": "2027-01-01T06:58:17.944Z",
   "sources": [
     "Investing.com",
     "MarketWatch",
     "investingLive"
   ],
   "items": [
+    {
+      "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
+      "link": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
+      "source": "Investing.com",
+      "category": "Forex",
+      "published": "2026-12-31T22:57:37.000Z"
+    },
+    {
+      "title": "It's a Wrap: 2026 — The year inflation returned, yields surged and the AI trade lost its momentum",
+      "link": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+      "source": "investingLive",
+      "category": "Macro data",
+      "published": "2026-12-31T22:02:17.000Z"
+    },
+    {
+      "title": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+      "source": "Investing.com",
+      "category": "Central banks",
+      "published": "2026-12-31T20:58:05.000Z"
+    },
+    {
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Stocks",
+      "published": "2026-12-31T20:35:00.000Z"
+    },
+    {
+      "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+      "link": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+      "source": "investingLive",
+      "category": "Central banks",
+      "published": "2026-12-31T19:10:53.000Z"
+    },
     {
       "title": "Trump hits refined copper imports with 15% tariff",
       "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
@@ -75,13 +110,6 @@
       "source": "Investing.com",
       "category": "Forex",
       "published": "2026-12-31T11:56:17.000Z"
-    },
-    {
-      "title": "Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-31T10:39:27.000Z"
     },
     {
       "title": "Reaction to US imposing import tariffs on refined copper",
@@ -175,20 +203,6 @@
       "published": "2026-12-31T00:01:23.000Z"
     },
     {
-      "title": "Index funds may soon buy $7 billion of gold and silver. Why prices might not follow",
-      "link": "https://investinglive.com/commodities/index-funds-may-buy-7-billion-of-gold-and-silver-why-prices-might-not-follow/",
-      "source": "investingLive",
-      "category": "Commodities",
-      "published": "2026-12-30T23:17:09.000Z"
-    },
-    {
-      "title": "12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
-      "link": "https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/",
-      "source": "investingLive",
-      "category": "Central banks",
-      "published": "2026-12-30T22:57:36.000Z"
-    },
-    {
       "title": "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes",
       "link": "https://www.investing.com/news/forex-news/loonie-weakens-slightly-amid-climb-in-the-us-dollar-after-hawkish-fed-minutes-5108007",
       "source": "Investing.com",
@@ -208,13 +222,6 @@
       "source": "Investing.com",
       "category": "Central banks",
       "published": "2026-12-30T14:20:39.000Z"
-    },
-    {
-      "title": "Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
-      "source": "Investing.com",
-      "category": "Central banks",
-      "published": "2026-12-30T10:32:09.000Z"
     }
   ]
 }
